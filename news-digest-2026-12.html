@@ -219,6 +219,72 @@
 
 <main>
 
+<!-- ===== 2026-12-03 ===== -->
+<section class="day-section" id="day-1203">
+  <div class="day-header" onclick="toggleDay(this)">
+    <h2>📰 每日 AI 动态精选 · 2026年12月3日（周四）</h2>
+    <span class="badge">AI Coding + 具身智能<span class="arrow">▼</span></span>
+  </div>
+  <div class="day-content">
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>Claude Code 2.1.335 发布：Linux 桌面端、远程 MCP 与“智能体脚手架审计”</h3>
+      <p>12 月 3 日，Anthropic 发布 <strong>Claude Code 2.1.335</strong>，一次带来 125 项变更。新增 Linux 桌面支持（<code>/desktop</code>、<code>claude --desktop</code>）、<code>claude mcp add --web</code> 从终端把远程 MCP 服务器添加为 claude.ai 连接器，以及 <strong>/claude-api harness-audit</strong>——专门检查为旧模型编写的智能体脚手架代码并给出 diff 修复建议。终端里点击文件路径即可并排查看代码，<code>/model</code>、<code>/mcp</code> 等命令也支持 Tab 补全。</p>
+      <ul>
+        <li>125 项变更，距 12 月 2 日的 2.1.334 仅一天，近一个月已迭代约 20 版</li>
+        <li>harness-audit 检查循环限制、子智能体、上下文管理、注入式提醒与会话启动代码</li>
+        <li>文件并排查看需在 Git 仓库内且终端宽度不少于 110 列</li>
+      </ul>
+      <blockquote>编码助手开始从“写代码”卷到“维护自己的脚手架”——把智能体工程经验固化成审计工具，比再加一个模型更实用。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>Devin 进入 AWS Transform：遗留代码现代化直接接到生产部署</h3>
+      <p>12 月 3 日，Cognition 在拉斯维加斯宣布 <strong>Devin in AWS Transform</strong>，这是与 AWS 共建的集成。AWS Transform 负责现代化遗留代码，Devin 接手把现代化后的应用送上 AWS 生产环境；客户可直接在 Transform 内把工程任务派给 Devin，工程师保留审核与放行权。Devin Bots 运行在云端独立机器上，可整包承担迁移、语言升级与跨数千文件的遗留系统改造。</p>
+      <ul>
+        <li>Forrester：37% 的企业决策者正在推进核心遗留系统现代化，但项目往往耗时数年</li>
+        <li>AWS 估计，跨代码库的重复转换工作消耗约 30% 的软件开发资源</li>
+        <li>Devin Bots 可处理数千文件规模的迁移，变更须经人类工程师审核批准后部署</li>
+      </ul>
+      <blockquote>把“代码现代化”和“上云落地”接成一条流水线，AI 工程师的计费单位从补全次数变成了整个项目。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>TeamCity 2026.3 把 Codex 与 Claude Code 塞进构建流水线</h3>
+      <p>JetBrains 发布 <strong>TeamCity 2026.3</strong>，新的 AI Agents 插件允许在构建步骤中直接运行 Codex 与 Claude Code 提示词——分析失败原因、总结变更、起草发布说明，并<strong>按构建统计 token 成本</strong>。同时 MCP “brave mode” 默认开启，可编辑和删除管线的 MCP 工具开箱可用；多节点安装的分布式缓存将在 2027.2 起成为必填项。</p>
+      <ul>
+        <li>AI Provider 连接支持 OpenAI、Anthropic、LiteLLM 与 JetBrains Air 凭据托管</li>
+        <li>每个构建的 token 消耗单独报告，AI 构建的账本透明化</li>
+        <li>brave mode 默认开启，JetBrains 建议改用细粒度访问令牌限制智能体操作范围</li>
+      </ul>
+      <blockquote>智能体进 CI/CD 是自然延伸，但“默认放开删除权限”是个提醒：权限边界最好收在令牌粒度上，而不是留在提示词里。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-embodied">具身智能</span>小米发布 Xiaomi-Robotics-U1：用生成模型缓解真机数据瓶颈</h3>
+      <p>12 月 2 日，小米正式发布 <strong>Xiaomi-Robotics-U1</strong>，被称为具身智能行业首款通用具身多视角生成与编辑大模型。它把机器人状态的多视角场景生成和自然语言指令场景编辑统一到一个框架，支持场景迁移、物体替换、元素增减、位置移动，一条自然语言指令即可同步优化机器人头部与双腕的观测场景。</p>
+      <ul>
+        <li>U1 搭建 AI 合成数据引擎，可基于少量真实示范批量生成多样化仿真训练场景</li>
+        <li>直接扩充 VLA（视觉-语言-动作）模型的训练样本池</li>
+        <li>针对真机采集成本高、场景样本单一、光照与杂物变化导致泛化能力弱等行业痛点</li>
+      </ul>
+      <blockquote>真机数据太贵，合成数据是国内具身团队绕不过去的一站；谁先把“生成—训练—真机迁移”闭环跑通，谁就拿到量产加速度。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-embodied">具身智能</span>人形机器人伦理强制性国标公示，8 项安全强标同步征求意见</h3>
+      <p>工业和信息化部 12 月 2 日发布公示，公开征求《人形机器人 伦理设计要求》强制性国家标准制修订计划项目意见，拟建立覆盖全生命周期的统一伦理底线与技术管控体系，补齐国内人形机器人伦理强制标准空白。《人形机器人 电气安全要求》《人形机器人 机械安全要求》等 <strong>8 项强制性国标</strong>同步征求意见，公示期为 12 月 3 日至 9 日。</p>
+      <ul>
+        <li>数据条款：知情授权、私密场景自动防护、生物特征加密、限时清理、报废整机数据不可逆销毁</li>
+        <li>交互条款：开机持续提示机器人身份、限制过度情感陪伴、情感模式一键关闭、禁止诱导情感依赖</li>
+        <li>每台设备须绑定唯一不可篡改编码，覆盖研发、生产、运营、监管与回收各方责任</li>
+      </ul>
+      <blockquote>伦理从“指引”走向“强标”，合规项会前移到设计阶段——部件厂最好提前把身份绑定、状态可追溯和急停安全链路留出接口。</blockquote>
+    </div>
+
+  </div>
+</section>
+
 <!-- ===== 2026-12-02 ===== -->
 <section class="day-section" id="day-1202">
   <div class="day-header" onclick="toggleDay(this)">
