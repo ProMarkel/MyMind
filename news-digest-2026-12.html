@@ -219,6 +219,67 @@
 
 <main>
 
+<!-- ===== 2026-12-06 ===== -->
+<section class="day-section" id="day-1206">
+  <div class="day-header" onclick="toggleDay(this)">
+    <h2>📰 每日 AI 动态精选 · 2026年12月6日（周日）</h2>
+    <span class="badge">AI Coding + 具身智能<span class="arrow">▼</span></span>
+  </div>
+  <div class="day-content">
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>agno v3.3.0 发布：Super Agent 后台协作，Claude/Codex 支持订阅凭据</h3>
+      <p>12 月 6 日，Agent 框架 <strong>agno 发布 v3.3.0</strong>，围绕 Company 协同、权限、文件系统与编码智能体系统性升级：Product 正式更名为 Goal，Super Agent 获得完整任务生命周期管理与后台执行、增量读取与完成通知能力，<strong>Claude 与 Codex 编码智能体支持订阅凭据、不再强依赖 API Key</strong>。</p>
+      <ul>
+        <li>Company Product 更名 Goal，任务上下文改为显式附加以减少膨胀</li>
+        <li>权限升级为 Role + Scope + 用户目录协同；SQLite/PostgreSQL 用户须强制数据库迁移</li>
+      </ul>
+      <blockquote>把多智能体协作做成一等公民，同时松开 API Key 的枷锁——这类框架正把 agent 从玩具推向可运维的生产系统。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>微软研究院开源 Freehand：把决策权还给模型的 agent harness</h3>
+      <p>微软研究院等团队开源 <strong>Freehand</strong>，遵循“苦涩的教训”，剥离预设工作流、固定工具集与自动上下文压缩，只给模型约 200 词提示、单个 bash 工具与实时成本/内存计量。论文显示在 GPT-6-astra、Claude Opus 5.5、Gemini 4 Carbon 三大家族共 11 组设置中，<strong>较 Codex、Claude Code 等官方 harness 平均高 5.1 分、单任务成本低 49%</strong>。</p>
+      <ul>
+        <li>Terminal-Bench 4 上 GPT-6-astra 达 57.1% / $3.12，对比 Codex 54.6% / $5.88</li>
+        <li>单一 bash 原语消除 93–98% 静态提示开销，累计输入 token 减少 44–91%</li>
+      </ul>
+      <blockquote>当模型足够强，“少即是多”再次应验——但作者也提醒：换用弱模型时结论反转，Freehand 目前仍是 alpha 且无沙箱。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>Claude Code 连发 2.1.336/337：终端变身企业级多云智能体平台</h3>
+      <p>12 月以来 Claude Code 已连发 4 版（2.1.334→2.1.337）。最新两版新增<strong>企业 Admin Console 组织级 hooks</strong>（策略执行、审计、审批门），并支持通过 base-URL 路由到 Amazon Bedrock、Google Cloud Agent Platform 与 Microsoft Foundry；2.1.337 加入 <code>/plugin install</code> 从 Git 仓库装插件、可点击文件路径等开发者特性。</p>
+      <ul>
+        <li>12 月累计 4 版；组织级 hooks + 多云路由成为规模化落地关键</li>
+        <li>Codex 将于 12 月 23 日退役 GPT-5.6 Sol/Terra，需升级至 CLI 0.166.0+ 映射新模型</li>
+      </ul>
+      <blockquote>竞争焦点从“模型多强”转向“谁掌握控制平面”——hooks、多云路由、Git 插件分发，都是把 agent 纳入企业治理的抓手。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-embodied">具身智能</span>人形机器人实景实训挑战赛马鞍山开赛：从“秀表演”到“真干活”</h3>
+      <p>12 月 5—6 日，2026 人形机器人与具身智能实景实训挑战赛在安徽马鞍山举行，<strong>围绕物流、制造、服务、安全、文体五大场景设 13 个赛项、100 余支赛队</strong>，把考场搬进邮政、工厂、超市等真实点位。工信部数据显示，2026 年上半年国产人形机器人整机超 400 款、产量超 4 万台，全年有望突破 10 万台。</p>
+      <ul>
+        <li>物流分拣峰值超 1100 件/小时；精密装配完成 24 小时连续 489 件电视机背板安装</li>
+        <li>马钢厂区完成 1372 公斤车轮牵引与 1950 公斤车辆拉动；快递上门最快 2 分 19 秒</li>
+      </ul>
+      <blockquote>赛场上的踉跄比 Demo 里的后空翻更有价值——行业标尺正从“能不能表演”切换到“能不能在工位上稳定交付”。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-embodied">具身智能</span>小鹏 IRON 商业化定价曝光：售价超 30 万元，利润率约为汽车四倍</h3>
+      <p>小鹏集团董事长兼 CEO 何小鹏近日表示，<strong>小鹏人形机器人售价将超过 30 万元、预计利润率约 50%，接近汽车业务的 4 倍</strong>，未来 3—5 年机器人业务利润有望超过汽车业务。按计划约 98% 机器人供外部商业伙伴，门店导购、博物馆导览等服务场景现阶段更具经济性。</p>
+      <ul>
+        <li>高阶通用人形机器人 IRON 目标 2027 年第二季度正式发布，2027 年下半年对外销售</li>
+        <li>可将汽车业务的芯片、模型与研发工具复用至机器人和 Robotaxi，对供应图灵 AI 芯片持开放态度</li>
+      </ul>
+      <blockquote>当车企把机器人当成“第二条增长曲线”来算账，商业化就不再是实验室话题——但 50% 利润率能否兑现，要看真实交付量。</blockquote>
+    </div>
+
+  </div>
+</section>
+
 <!-- ===== 2026-12-05 ===== -->
 <section class="day-section" id="day-1205">
   <div class="day-header" onclick="toggleDay(this)">
