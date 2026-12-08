@@ -219,6 +219,71 @@
 
 <main>
 
+<!-- ===== 2026-12-08 ===== -->
+<section class="day-section" id="day-1208">
+  <div class="day-header" onclick="toggleDay(this)">
+    <h2>📰 每日 AI 动态精选 · 2026年12月8日（周二）</h2>
+    <span class="badge">AI Coding + 具身智能<span class="arrow">▼</span></span>
+  </div>
+  <div class="day-content">
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>Claude Code 2.1.339：Code Mode 支持远程接管与后台运行</h3>
+      <p>Anthropic 于 12 月 8 日凌晨发布 <strong>Claude Code 2.1.339</strong>：Code Mode 新增 Remote Control、/background 与 /fork，远程会话里能查看正在运行命令的实时输出；/model 在 Bedrock、Vertex 与 Foundry 上加入 Haiku 5.5。插件安装改为用户级即时生效，已打开的会话会自动加载新装插件。</p>
+      <ul>
+        <li>05:23 发版，Code Mode 新增 Remote Control、/background、/fork</li>
+        <li>Bedrock、Vertex、Foundry 加入 Haiku 5.5；/plugin install 改为用户级立即安装</li>
+        <li>同日 Qwen Code 0.29.6 子代理可设 maxTurns 上限，Anthropic 双 SDK 补齐企业策略声明接口</li>
+      </ul>
+      <blockquote>远程接管加后台运行，等于把 Code Mode 变成能挂着跑的工作台；代价是权限与账号切换提示变多，团队最好先把托管设置理一遍。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>MiniMax 开源 MFlashKV：KV 缓存从 HBM 搬上 SSD，成本降 99.4%</h3>
+      <p>MiniMax 12 月 7 日以 MIT 协议开源 <strong>MFlashKV</strong> 并发布 35 页论文，配合旗舰模型 M4 把 KV 缓存从稀缺的 HBM 下沉到 NVMe SSD 池，通过稀疏注意力提前选块、边算边取回。这让 2.74T 参数的 M4 能在显存仅为 GB300 一半的华为芯片上运行，长上下文并发的成本结构被改写。</p>
+      <ul>
+        <li>缓存成本从 220 美元/GB 降至 1.25 美元/GB，降幅 99.4%</li>
+        <li>768 路并发吞吐与全显存方案持平；1920 路并发下达 5.38 万 Token/秒</li>
+        <li>单芯片吞吐 1589 tokens/sec、单用户 100 tokens/sec，已适配昇腾 950DT</li>
+      </ul>
+      <blockquote>显存决定上下文能开多长，SSD 决定敢同时开多少条——长程编码从技术演示变成生意，靠的是后一个数字；但依赖特定注意力模式，通用性仍待验证。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>智能体自主跑实验室：29 项研发任务仅 3.4% 达标</h3>
+      <p>Meta FAIR 联合高校于 12 月 6 日发布 <strong>Mini-Frontier-Lab</strong> 基准，把 AI 研发拆成预训练、SFT、强化学习与对齐部署等 29 项任务，每项在 8 张 H100 上真实运行 3—14 小时，代码以 MIT 许可开源。八套编码智能体方案累计试验 464 次，最佳组合仅 2/58 达到专家参考线。</p>
+      <ul>
+        <li>29 项开放任务覆盖研发全流程，单项运行 3—14 小时，按真实算力计时</li>
+        <li>8 套方案 464 次试验，最佳组合 2/58 达标（约 3.4%），5 次达到参考线</li>
+        <li>失败集中在长链条误差累积与自我校验；结果由团队自跑、尚未独立复现</li>
+      </ul>
+      <blockquote>3.4% 把“AI 自主做 AI”从叙事拉回工程现实——会写代码和能做研发之间，还隔着一个数量级。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-embodied">具身智能</span>Spirit AI 开源 Spirit v1.8：500 小时打平前代 5000 小时</h3>
+      <p>Spirit AI 于 12 月 7 日开源具身基础模型 <strong>Spirit v1.8</strong>，主打数据效率：可比实验中，500 小时预训练的预测误差低于前代 v1.5 用 5000 小时的结果。团队用评测反馈指导采样比例，配合跨本体对齐与自动质检筛掉低质示教，把竞争焦点从数据堆量转向每小时数据能长出多少能力。</p>
+      <ul>
+        <li>500 小时达到前代 5000 小时效果，Scaling 指数提升 25%（10 倍→18 倍）</li>
+        <li>66 个未见场景零样本成功率 40.4%，累计 970 次真机试验</li>
+        <li>六类家务任务每类仅 100 条示教；数字为企业自评，待第三方复现</li>
+      </ul>
+      <blockquote>机器人缺的不是硬盘里的小时数，而是每小时示教能沉淀多少可迁移能力——这改变的是采集预算表，不是物理定律。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-embodied">具身智能</span>成都发布“鸿鹄贰号”：2.05 米全球最高全尺寸双足人形机器人</h3>
+      <p>12 月 8 日，成都发布<strong>“鸿鹄贰号”全尺寸双足人形机器人</strong>，身高 2.05 米，官方称其为全球最高的全尺寸双足机型。该机搭载自研“最强大脑”，实现环境认知、任务规划与操作执行的端到端协同，定位是走进大国工程建设现场，而不是展台演示。</p>
+      <ul>
+        <li>身高 2.05 米，74 个自由度，支持 360° 全向回转</li>
+        <li>负载超 50 公斤，电子皮肤精度 0.005 牛</li>
+      </ul>
+      <blockquote>把全尺寸和负载堆到工程现场的量级，比拼跳舞翻跟头更接近能签合同的场景。</blockquote>
+    </div>
+
+  </div>
+</section>
+
 <!-- ===== 2026-12-07 ===== -->
 <section class="day-section" id="day-1207">
   <div class="day-header" onclick="toggleDay(this)">
