@@ -219,6 +219,72 @@
 
 <main>
 
+<!-- ===== 2026-12-09 ===== -->
+<section class="day-section" id="day-1209">
+  <div class="day-header" onclick="toggleDay(this)">
+    <h2>📰 每日 AI 动态精选 · 2026年12月9日（周三）</h2>
+    <span class="badge">AI Coding + 具身智能<span class="arrow">▼</span></span>
+  </div>
+  <div class="day-content">
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>MiniMax 开源 MiniMax Code：Token 消耗降 57.1%，成本不到 Claude Code 一半</h3>
+      <p>12 月 9 日，MiniMax 发布 <strong>MiniMax Code</strong> 技术报告并以 MIT 协议开源核心代码。在同一底层模型、230 项任务的对照测试中，MiniMax Code 得分 57.59%，与排名第一的 Claude Code（58.18%）仅差 0.59 个百分点、统计上不显著，但单任务 Token 消耗低 57.1%、加权成本低 55.1%。效率差异来自 Harness 层：压缩历史记录、按需加载工具说明、合并多步操作。</p>
+      <ul>
+        <li>8 款框架统一自动评分器，覆盖软件工程、终端、浏览器/桌面操作与深度检索；Claude Code 58.18% 居首</li>
+        <li>浏览器与桌面实验中模型请求从 132 次降至 26 次，Token 从 1590 万降至 143 万</li>
+        <li>111 项任务测试分工策略：可并行任务用 M4 拆解验收 + Flash 执行，强依赖任务由 M4 独立完成</li>
+      </ul>
+      <blockquote>模型能力趋同后，"少说话"的 Harness 成了新的成本战场——伯克利同日的 HarnessTax 论文也指向同一结论。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>Claude Code v2.1.340：企业管理能力收紧，修掉一批稳定性顽疾</h3>
+      <p>Anthropic 在 12 月 8 日推出 <strong>Claude Code v2.1.340</strong>，重点是企业治理与稳定性：托管设置新增 lockedEffortLevel 可锁定推理强度，使用 Vertex AI 的组织可用 Google 登录替代自有 gcloud 凭据，Gateway 增加设置加载校验与审计事件。修复清单涵盖 git 无响应挂起、Code Mode 后台代理卡住消息、连续粘贴丢字与非英文乱码等常见问题。</p>
+      <ul>
+        <li>managed.require_loaded_settings 可拒绝未加载组织设置的用户请求；审计事件新增登录 IP 与 User-Agent</li>
+        <li>提示 4 项 Claude Desktop 将于 12 月 17 日停止接受的设置（如 chatTabEnabled）</li>
+        <li>近 30 天 19 个版本、7 天 5 个版本，中位发布间隔约 26 小时</li>
+      </ul>
+      <blockquote>治理能力（锁定强度、审计、准入校验）正取代新功能成为企业版更新的主角——编码智能体已经进了生产系统，不只是开发者的玩具。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>Orca 登顶 GitHub 7 日飙升榜：多智能体并行编程成新热点</h3>
+      <p>12 月 9 日更新的 GitHub 7 日飙升榜中，<strong>Orca</strong>（stablyai/orca）以 7 日新增 16,956 星排名第一。它让 Codex、Claude Code、OpenCode、Pi 等终端代理在各自独立的 Git worktree 中并行工作，并提供终端、审阅、移动控制与远程 SSH 工作流。同榜还有消费级硬件本地推理引擎 Strata、通过 MCP 接入智能体的逆向工程层 REA，以及编码代理开源控制界面 T3 Code。</p>
+      <ul>
+        <li>Orca 累计 16.6 万星、7 日 +16,956；30 日增长 +46,992 星居首</li>
+        <li>REA 以 49.3 万星、30 日 +50,321 星位居 30 日增长榜第二</li>
+        <li>T3 Code 累计 9.3 万星，支持移动端、网页端与 Electron 桌面端远程操作代理</li>
+      </ul>
+      <blockquote>单代理比拼模型，多代理比拼编排——worktree 隔离加远程审阅，正把"一人带一队 agent"从概念变成可安装的开源工具。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-embodied">具身智能</span>GEIA 创新周北京站开幕：1500 余名高管聚焦从"1 到 10"规模化</h3>
+      <p>12 月 9 日，<strong>GEIA 创新周 2026 北京站</strong>主论坛开幕，1500 余名高管、600 多家院校企业参会；10 日并行 10 余场技术与应用论坛，11 日直奔标杆工厂并颁发元启奖。工信部数据显示，2025 年我国人形机器人规上企业营收突破 3000 亿元，2026 年上半年达 1655 亿元、同比增长 24.5%，上半年出货量已超 4 万台、全球占比升至 97%。</p>
+      <ul>
+        <li>2026 上半年国内人形机器人出货超 4 万台，全球占比约 97%</li>
+        <li>2026 上半年规上企业营收 1655 亿元、同比 +24.5%；2025 全年突破 3000 亿元</li>
+        <li>上海站 123 场一对一洽谈、深圳站 579 家单位 151 场精准对接，北京站延续投融资对接主线</li>
+      </ul>
+      <blockquote>展会关键词从"炫技"换成"成本结构、量产基础、场景复制"——真正的问题不是能不能造，而是能不能重复卖。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-embodied">具身智能</span>DeepSeek 连投机器人公司，优必选超仿生营业员进电信营业厅</h3>
+      <p>12 月 8 日晚至 9 日，具身智能"资金 + 场景"双线推进：企查查显示 DeepSeek 运营主体杭州深度求索新增为上海温宇瓦力科技股东；另据第一财经，DeepSeek 又入股成立仅 3 个月的理格万物，其法定代表人俞涛为逐际动力前人形机器人基础模型负责人。同期天翼电信终端联合优必选发布超仿生人形机器人营业员"小优"，面向电信智慧营业厅定制，计划向全国数万家网点拓展。</p>
+      <ul>
+        <li>DeepSeek 此前以 1.408 亿元参与宇树科技 IPO 战略配售，最新入股成立仅 3 个月的理格万物</li>
+        <li>"小优"计划逐步覆盖全国数万家电信营业厅网点</li>
+        <li>冷思考：中科院专家指出已出货人形机器人约八成用于数据积累、教育与商演，进入实际产线比例仍低</li>
+      </ul>
+      <blockquote>大模型厂商从"卖模型"走向"持本体"，电信营业厅提供了高频可复制的真实场景；但八成机器人没进产线提醒我们，出货量不等于生产力。</blockquote>
+    </div>
+
+  </div>
+</section>
+
 <!-- ===== 2026-12-08 ===== -->
 <section class="day-section" id="day-1208">
   <div class="day-header" onclick="toggleDay(this)">
