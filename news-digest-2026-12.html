@@ -219,6 +219,71 @@
 
 <main>
 
+<!-- ===== 2026-12-12 ===== -->
+<section class="day-section" id="day-1212">
+  <div class="day-header" onclick="toggleDay(this)">
+    <h2>📰 每日 AI 动态精选 · 2026年12月12日（周六）</h2>
+    <span class="badge">AI Coding + 具身智能<span class="arrow">▼</span></span>
+  </div>
+  <div class="day-content">
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>OpenAI 发布 GPT-6.3 Astra：Codex 与 API 引入最长 24 小时"持续模式"</h3>
+      <p>北京时间 12 月 12 日凌晨，OpenAI 发布新一代旗舰模型 <strong>GPT-6.3 Astra</strong>，首次让前沿模型具备原生音视频理解能力，并在编程工具 Codex 与 Responses API 中引入<strong>"持续模式"（Persistent Mode）</strong>：模型可围绕同一目标自主工作数小时、单次请求最长 24 小时，自行检查假设、调用工具、失败后改换方案，无需人反复输入提示词。 OpenAI 称宣传视频本身就是模型用代码与动画软件制作的。</p>
+      <ul>
+        <li>Terminal-Bench 4.1 智能体编程 67.3%，高于 Claude Opus 5.5 / Fable 5.2 的 65.8% 与 Gemini 4 Neon 的 61.2%；代码迁移基准 Vals Code Migration 达 89.6%</li>
+        <li>持续模式下高难度数学题得分 67.3%→78.5%，KernelGen 高性能内核测试 60.8%→76.5%</li>
+        <li>API 价格与 GPT-6.2 Astra 持平：输入 8 美元 / 输出 40 美元（每百万 token）；Plus / Pro / Business 额度为上一代的 3 倍</li>
+      </ul>
+      <blockquote>模型从"随叫随应的顾问"变成"能自己干一整天的执行者"。当跑分差距缩到 1—2 个百分点，真正的分水岭变成了谁能长时间自主推进而不跑偏——以及这套无穷大按钮会带来多长的账单。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>GitHub Issue Artifacts 正式 GA：Agent 产出的方案与原型可挂在工单上</h3>
+      <p>GitHub 于 12 月 10 日宣布 <strong>Issue Artifacts 结束公开预览、正式可用（GA）</strong>，距进入公测约五周。编码智能体生成的计划、调研、链接、HTML 可视化原型如今可以作为"工件"直接附加到 issue 上，与工作项长期存放在一起，给后续接手的 agent 与同事提供持久上下文，而不是沉在聊天记录里。</p>
+      <ul>
+        <li>GA 新增全屏查看、在 Copilot 应用内直接创建/编辑 HTML 工件，以及从 Slack 话题一键建 issue 并自动把对话附为工件</li>
+        <li>新增 <code>gh issue artifact</code> 命令（create/edit/list/view/download/delete），任何基于 GitHub CLI 的编码智能体都能读写</li>
+        <li>覆盖 Free / Team / Enterprise Cloud；Enterprise Server 3.25 支持，带数据驻留的 Enterprise Cloud 计划 2027 年初上线</li>
+      </ul>
+      <blockquote>把"agent 写下的计划"从会话窗口搬到工单侧栏，是个小改动，却补上了多智能体接力的关键一环：下一个 agent 终于能读到上一个 agent 读过什么、排除了什么。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>社区真实账单：Claude Code 占 AI 编码支出的 71%，Codex CLI 19.4%</h3>
+      <p>匿名 opt-in 统计站 clawdboard 截至 12 月 12 日 01:10 UTC 的数据显示，101 名开发者在其上追踪了 12 款 AI 编码工具、约 <strong>226 万美元估算支出与 4364.8B token</strong>。Claude Code 以 71.0%（约 160 万美元）占据社区支出的绝对多数，Codex CLI 19.4%（约 43.9 万美元），Pi 3.8%、OpenCode 3.2%、Hermes Agent 2.3% 分列其后。</p>
+      <ul>
+        <li>Claude Code 侧 63 名开发者，人均约 2.54 万美元、中位数 6600 美元；最常用模型 Opus 5.5 占其支出的 42.2%</li>
+        <li>数据来自自愿上报的使用日志、按小时刷新，属社区样本而非全市场，样本偏差需留意</li>
+      </ul>
+      <blockquote>和"启动次数""下载量"榜单不同，这是真金白银的账单：在重度用户群里，Claude Code 已经吃掉了七成预算。不过 101 人的自愿样本只能看趋势，别当市场份额绝对值。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-embodied">具身智能</span>"一个季度 1.6 万台，账本却先破了"：人形机器人量增利减</h3>
+      <p>Counterpoint 12 月 11 日发布的 2026 年三季度数据显示，<strong>全球人形机器人单季出货超 1.6 万台、全年预计超 3.8 万台</strong>，前五名清一色中国厂商、合计约 85%（智元 28.8%、宇树 26.1%、优必选 19.8%、银河通用 5.0%）。但同一周宇树交出的三季报显示：营收增长近七成，扣非净利与经营现金流却双双下滑，价格战与交付成本已先于规模效应到来。</p>
+      <ul>
+        <li>宇树三季报：营收 6.65 亿元、同比 +69.93%，扣非净利同比 -17.42%，前三季经营现金流净额 1.94 亿元、同比 -54.69%</li>
+        <li>增量主要来自主题乐园、门店、展馆等"不需要改产线"的场景；IDC 统计科研教育/表演展示/数据采集合计仍占出货 69%，真正进入智能制造约 12.8%</li>
+        <li>行业提醒：去年全球全尺寸人形仅售出约 7000 台，同期工业机器人安装超 60 万台</li>
+      </ul>
+      <blockquote>"服务员先上岗，工人还在面试。"出货量不能直接读成制造业渗透率；前五名吃掉 85% 既是供应链优势，也意味着腰部厂商的窗口正在快速收窄。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-embodied">具身智能</span>中国首次将腿式机器人单列出口管制，12 月 29 日起施行</h3>
+      <p>商务部、海关总署 11 月 30 日联合发布 2026 年第 63 号公告，对部分腿式机器人相关物项实施出口管制，<strong>12 月 29 日起施行</strong>——这是中国首次把腿式机器人作为独立物项类别纳入管制。边界分整机、关节、软件三层，公告明确这不是禁止出口，合规申请将依法批准。</p>
+      <ul>
+        <li>整机层：重量（不含电池 ≥65kg / 含电池 ≥80kg）、续航 ≥25km、速度 ≥25km/h、工作温度等七项参数任一触线即需许可</li>
+        <li>关节层：一体化关节须同时满足最大扭矩 >200N·m 且扭矩密度 >100N·m/kg；专用操作系统、仿真与运动控制等软件技术单列</li>
+        <li>商务部受理后一般 45 个工作日内决定；背景是 2025 年中国工业机器人出口增长 48.7%、首次成为净出口国</li>
+      </ul>
+      <blockquote>清单是"定标"而非"关闸"，但定标本身就会改写生意：45 个工作日的许可周期会直接写进交付合同，而软件、云账号、固件推送被单列，堵住了"卖不了整机就卖图纸"的绕行路径。</blockquote>
+    </div>
+
+  </div>
+</section>
+
 <!-- ===== 2026-12-11 ===== -->
 <section class="day-section" id="day-1211">
   <div class="day-header" onclick="toggleDay(this)">
