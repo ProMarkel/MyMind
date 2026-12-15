@@ -219,6 +219,72 @@
 
 <main>
 
+<!-- ===== 2026-12-15 ===== -->
+<section class="day-section" id="day-1215">
+  <div class="day-header" onclick="toggleDay(this)">
+    <h2>📰 每日 AI 动态精选 · 2026年12月15日（周二）</h2>
+    <span class="badge">AI Coding + 具身智能<span class="arrow">▼</span></span>
+  </div>
+  <div class="day-content">
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>Claude Code v2.1.347 上线 /eval-builder：用历史 PR 给 /code-review 做回归测试</h3>
+      <p>12 月 14 日发布的 v2.1.347 带来 beta 功能 <code>/eval-builder</code>，可在自己过去的历史 PR 上测试 <code>/code-review</code>，对比一份 <code>REVIEW.md</code> 的改动是否真让审查变好。同批更新还有一批"防手滑"护栏：macOS / Linux / WSL 下即使在脚本里也拒绝 <code>rm</code> 家目录、整块磁盘或顶层系统目录；auto 模式被拦截时给出"这次允许 / 总是允许"提示（<code>ctrl+x o</code> / <code>ctrl+x y</code>）。</p>
+      <ul>
+        <li>v2.1.347（12-14 UTC 发布）：30 天内 18 个版本、近 7 天 5 个，中位发布间隔约 25 小时</li>
+        <li><code>/eval-builder</code> 仅在付费 Claude 计划 beta；配合 REVIEW.md 做审查质量的回归验证</li>
+        <li>新增 MCP skills（Bedrock / Vertex / Foundry）、fork 与子智能体中的 MCP tasks、企业 IdP 设备登录、OTel 导出重试</li>
+      </ul>
+      <blockquote>把"提示词改得好不好"变成可回归验证的工程问题，这一步比再加十条规则有价值。那个 <code>rm</code> 护栏尤其该点赞——上周 AI Hulud 蠕虫刚演示了"吊销令牌就清家目录"的暗桩，工具层硬拦才是真防线。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>额度与权限成为主战场：ChatGPT/Codex 合并用量，Claude Code 补齐企业登录</h3>
+      <p>12 月 14—15 日的编码工具更新集中落在"账本"和"门禁"上：OpenAI 移除 ChatGPT 的 Work 标签页，<strong>Codex 与 ChatGPT 合并为同一用量额度</strong>，Pro 用户额度合并并免费重置一次；Anthropic 则在 Claude Code v2.1.347 中新增企业 IdP 设备管理登录（<code>inferenceIdpOidc</code> + <code>ANTHROPIC_BASE_URL</code>），不再需要 <code>apiKeyHelper</code> 脚本。</p>
+      <ul>
+        <li>ChatGPT 移除 Work 标签页，Codex 与 ChatGPT 共用同一额度池，Pro 用户免费重置一次</li>
+        <li>Claude Code 企业管理设置新增 <code>inferenceIdpOidc</code> / <code>ANTHROPIC_BASE_URL</code> 设备登录；MCP skills 在 Bedrock / Vertex / Foundry 开启 beta</li>
+        <li>ChatGPT Business 额度现可在 Devin 中使用（Cognition 12-14 更新）</li>
+      </ul>
+      <blockquote>编码智能体的竞争已经从"谁更会写代码"转向"谁管得住账"。额度合并省的是重复订阅的钱，企业 IdP 接的是审计与离职回收——这些都是团队规模化用 Agent 的硬前提。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>不训练、不给示范：苹果让大模型现场写代码指挥机械臂，108 次真机成功 104 次</h3>
+      <p>苹果 13 位研究者在 arXiv 论文《On Agentic Manipulation Policies》中换了个思路：不给机器人看任何示范、不做任务专用训练，直接让<strong>通用大模型写 Python 代码指挥机械臂</strong>。真机上测 108 次成功 104 次，同场对比的两个专为机器人训练的模型分别只成功 49 次和 30 次。北大 DAGroup 的 PyRUA-Coder 也走"Code as Action"路线，纯仿真训练、零真机数据。</p>
+      <ul>
+        <li>苹果：108 次真机试验成功 104 次（约 96.3%），对比专用模型 49 次 / 30 次</li>
+        <li>北大 PyRUA-Coder：LIBERO 88.5% vs GPT-6 Astra 77.5%；RoboTwin 2.0 零样本 57.1%，为 π0.5 / Dream-1 最好成绩的 3.8 倍</li>
+        <li>速度：48GB RTX 4090 每轮推理不到 1 秒（比调用 GPT-6 Astra 快 24 倍），双 B300 云端每轮 0.15 秒（近 150 倍）</li>
+      </ul>
+      <blockquote>"给机器人写程序"这条路被两条独立证据同时验证：不改模型参数，靠符号化的动作表示也能跨过 sim2real。对做 AI Coding 的人尤其有意思——我们手里的工具链，可能就是下一具身体的大脑。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-embodied">具身智能</span>宇树开源 Unitree RobotSkills：把 Coding Agent 接到机器人上，自然语言调技能</h3>
+      <p>宇树科技在 GitHub 开源机器人技能框架 <strong>Unitree RobotSkills</strong>（Apache-2.0），核心是把 AI 智能体与实体机器人的执行链路打通。开发者把技能库接入 Codex、Claude Code、DeepSeek-Harness 等主流 Agent，配合 GPT、Claude、DeepSeek、Qwen 等模型，用自然语言指令即可驱动机器人完成任务，无需额外采集数据或从零训练。</p>
+      <ul>
+        <li>Apache-2.0 开源，适配 R1-D、R1-7a、G1-D 等多款宇树机型</li>
+        <li>已上线技能覆盖自主导航、绘画、中国象棋、五子棋、制作三明治、马克笔 / 洗漱台整理、叠衣等</li>
+        <li>架构分层：Agent 理解指令与规划、技能库提供执行原语、机器人负责物理操作</li>
+      </ul>
+      <blockquote>这是"Coding Agent 即机器人上层控制器"的一次标准化尝试——把任务能力做成可插拔技能包，跟我们给 CLI Agent 装 skill 是同一套思路。生态一旦起来，具身开发的门槛会像当年 npm 一样被拉低。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-embodied">具身智能</span>工信部与国资委联合启动实景实训专项行动：目标万台级落地，首提"机器人即服务"</h3>
+      <p>12 月 14 日，工信部与国资委联合发布 2026 年度人形机器人与具身智能实景实训专项行动通知，面向工业、特种、服务等重点场景，一体推进实训空间建设、创新应用联合体培育、作业技能攻关和部署验证。目标到 2026 年底在代表性场景完成应用验证与常态部署，凝练百个以上高价值场景、带动万台级规模落地能力。</p>
+      <ul>
+        <li>各省级地区选取重点场景单元不少于 20 个，各央企不少于 10 个场景</li>
+        <li>目标：百个以上高价值应用场景、万台级规模落地能力</li>
+        <li>首次鼓励"人形机器人即服务"，按效用付费、经营性租赁降低用户投入门槛</li>
+      </ul>
+      <blockquote>政策从"鼓励探索"变成"任务分解 + 时间节点"，意味着 2027 年的采购与场景验证路径已经铺好。不过通知同时强调真实作业成功率、安全可靠性和经济可行性——展台 Demo 的好日子到头了。</blockquote>
+    </div>
+
+  </div>
+</section>
+
 <!-- ===== 2026-12-14 ===== -->
 <section class="day-section" id="day-1214">
   <div class="day-header" onclick="toggleDay(this)">
