@@ -219,6 +219,72 @@
 
 <main>
 
+<!-- ===== 2026-12-16 ===== -->
+<section class="day-section" id="day-1216">
+  <div class="day-header" onclick="toggleDay(this)">
+    <h2>📰 每日 AI 动态精选 · 2026年12月16日（周三）</h2>
+    <span class="badge">AI Coding + 具身智能<span class="arrow">▼</span></span>
+  </div>
+  <div class="day-content">
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>Claude Code 上线双向语音对话：动口改代码，但审批仍需手动确认</h3>
+      <p>12 月 16 日，Anthropic 通过开发者账号 ClaudeDevs 宣布，<strong>Claude Code 在桌面端与网页端上线双向语音对话（Talk to Claude）Beta</strong>。用户点击输入框声波图标即可发起语音通话，口述需求后 Claude 以语音作答并把要求传递给当前编程会话，执行时还会"边做边解说"实时汇报进度。</p>
+      <ul>
+        <li>面向 Pro、Max、Ultra、Team 付费用户开放，桌面端与 Chrome / Safari / Edge / Opera 网页端可用</li>
+        <li>命令行终端、VS Code 扩展与移动端暂不支持双向语音（此前仅支持 /voice 单向听写）</li>
+        <li>涉及权限申请、执行计划审批及多项选择的环节，仍需在屏幕上人工确认</li>
+      </ul>
+      <blockquote>从"你说话它转录"到"边做边解说"的双向通道，语音正在成为编程 Agent 的第三种输入维度。但 Anthropic 把审批留在屏幕上——效率可以提速，安全审查不能靠嘴上说过。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>腾讯 CodeBuddy 更名 WorkBuddy Code，5.0 主打 Goal 模式与自主验证</h3>
+      <p>12 月 15 日，腾讯云 AI 编程工具 CodeBuddy 正式更名 <strong>WorkBuddy Code</strong> 并同步发布 5.0 版本，纳入 WorkBuddy 品牌与账号体系、共享积分。新版本针对任务执行、安全授权、效果验证、协作方式与多项目管理五大场景升级，带来 Goal（/goal 设定可验收目标，未达成就继续干）、Fork、Steer、Browser Use / CDP 等能力。</p>
+      <ul>
+        <li>腾讯内部评测：相比 4.12 系列，输入 Token 消耗 -46.2%、平均任务耗时 -45.7%、任务解决率 +6 个百分点</li>
+        <li>安全沙箱统一管控文件 / 命令 / 网络访问，修改前留备份、删除优先进回收站</li>
+        <li>WorkBuddy 日活超 1000 万、日均 Token 消耗超 100 万亿；QClaw 将于 12-24 停运并迁入</li>
+      </ul>
+      <blockquote>把"写代码"并入通用办公工作台的账号与积分体系，是一次典型的入口收敛。Goal 模式把验收条件写进任务本身，比"催它继续"更接近工程化的交付思路。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>同一个真实 Bug 实测：Claude Code 2 分 29 秒，Codex 7 分 58 秒</h3>
+      <p>AI Weekly 12 月 16 日发布一份"单任务对照实验"：用完全相同的 prompt 让 Codex（GPT-6.3 Astra，persistent 推理）与 Claude Code（Opus 5.5）各自修复同一个 <code>rm -rf</code> 防护钩子漏洞。两者都通过了提示词列出的 6 个绕过命令与原有测试套件，但在 15 个未告知的额外陷阱命令上拉开差距。</p>
+      <ul>
+        <li>耗时：Codex 7 分 58 秒（15 条 shell 命令）vs Claude Code 2 分 29 秒（27 轮、15,342 输出 token）</li>
+        <li>15 个隐藏陷阱命令：Claude Code 正确处理 13 个，Codex 处理 6 个</li>
+        <li>测试套件：7,498/7,498 vs 7,544/7,544 全通过；Claude Code 自估单次成本约 1.20 美元</li>
+      </ul>
+      <blockquote>"单次单任务，别当排行榜"——作者自己的提醒很到位。有意思的是差距不体现在"能不能修好"，而在面对没说过的边界时谁更稳：这正是编码 Agent 从 demo 走向生产的分水岭。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-embodied">具身智能</span>赛力斯发布物理 AI 品牌 AIROB，十余家车企竞逐机器人赛道</h3>
+      <p>12 月 16 日新华财经、央广网报道，赛力斯 12 月 14 日发布物理 AI 品牌 <strong>AIROB（AI + ROBOT，"智伴同行"）</strong>，人形机器人已进入重庆超级工厂，在问界产线承担总装下线后的外观检测与底盘辅助检测，首款消费级四足机器人将于 12 月 17 日发布。国内已有比亚迪、长安、上汽、广汽、奇瑞、小鹏、蔚来、理想、零跑等十余家车企以自研、孵化、投资等方式入局。</p>
+      <ul>
+        <li>赛力斯超级工厂划出独立机器人组装产线，人形机器人年设计产能 6000 台，核心部件国产化率 75%</li>
+        <li>服务型机器人 R11 部署于用户中心与展厅，四轮足 D20 已在厂区常态化巡逻</li>
+        <li>赛力斯凤凰与火山引擎签署具身智能合作协议，并与华为合作开发机器人电机系统、累计申请专利超 70 项</li>
+      </ul>
+      <blockquote>车企造机器人的底气是供应链复用：电池、激光雷达、控制芯片几乎可以无缝迁移。但分析师也提醒，特斯拉自己都多次"跳票"——从车到机器人从来不是划等号，真正的考题是真实场景里的稳定作业。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-embodied">具身智能</span>三大催化引爆机器人板块：亦庄半马取消遥控，2027 全球出货预期 20 万台</h3>
+      <p>12 月 16 日 A 股人形机器人概念逆势大涨，广宇集团开盘 1 秒涨停、封单 103.3 万手，维宏股份涨超 15%，鸣志电器、兆威机电等多股 10CM 涨停。消息面三重催化：北京亦庄宣布拟于 <strong>2027 年 4 月 18 日举办人形机器人半程马拉松</strong>（竞速组取消遥控、鼓励跌倒后自主复位）；GPT-6.3 Astra 真机测评机器人操控能力跃升；量产时间表与出货预期同步明确。</p>
+      <ul>
+        <li>GPT-6.3 Astra 在 AA-Robotics v0.1 真实机械臂测试得 96 分，较上一代 +17 分，单任务耗时缩短约 31%</li>
+        <li>马斯克给出 Optimus 2027 年 Q4 规模化生产时间表；高盛产业链专家会预计 2027 年全球人形机器人出货 20 万台，较 2026 年翻倍</li>
+        <li>深圳前 10 个月机器人出口 151.5 亿元、同比增长 13 倍以上，销往 120 余个国家和地区</li>
+      </ul>
+      <blockquote>赛事规则里"取消遥控"这条比股价更值得关注——它把评测标准从"能不能走完"改成了"能不能自己走完"。当然，20 万台出货目前还是券商预期，赛道仍在导入期向成长期过渡，别把预测当财报读。</blockquote>
+    </div>
+
+  </div>
+</section>
+
 <!-- ===== 2026-12-15 ===== -->
 <section class="day-section" id="day-1215">
   <div class="day-header" onclick="toggleDay(this)">
