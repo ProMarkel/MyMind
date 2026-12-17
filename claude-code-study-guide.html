@@ -627,6 +627,7 @@ function renderEpisodes() {
 function toggleEpisode(idx) {
   const card = document.getElementById('ep' + idx);
   card.classList.toggle('open');
+  fitVideoWrapper();  // 展开后立即重算：切换模块会重绘列表，新卡片不在 ResizeObserver 里
 }
 
 function checkAnswer(el, feedbackId, chosen, correct) {
@@ -648,9 +649,8 @@ function checkAnswer(el, feedbackId, chosen, correct) {
 function fitVideoWrapper() {
   document.querySelectorAll('.video-fit').forEach(fit => {
     const wrap = fit.querySelector('.video-wrapper');
-    if (!wrap) return;
-    const scale = fit.clientWidth / 938;
-    wrap.style.transform = 'scale(' + scale + ')';
+    if (!wrap || !fit.clientWidth) return;  // 折叠卡片宽度为 0，跳过，避免把 scale 写成 0
+    wrap.style.transform = 'scale(' + (fit.clientWidth / 938) + ')';
   });
 }
 renderTabs();
@@ -658,7 +658,7 @@ renderEpisodes();
 fitVideoWrapper();
 if (window.ResizeObserver) {
   const ro = new ResizeObserver(fitVideoWrapper);
-  document.querySelectorAll('.video-fit').forEach(f => ro.observe(f));
+  ro.observe(document.getElementById('episodeList'));  // 观察稳定列表，卡片重绘后仍覆盖
 } else {
   window.addEventListener('resize', fitVideoWrapper);
 }
