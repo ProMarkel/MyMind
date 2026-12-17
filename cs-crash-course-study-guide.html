@@ -300,13 +300,13 @@
     margin-bottom: 4px;
   }
 
-  /* Bilibili 完整页裁剪(宽屏模式)：iframe 固定 1400px 画布，把 B 站布局锁在 left=104/top=168 这一档
-     播放器实测精确尺寸 1178×706，裁剪窗口以此为基准，外层 .video-fit 等比缩放适配窄容器
-     用户需在嵌入播放器内点一次「宽屏模式」按钮，播放器即精确填满窗口 */
+  /* Bilibili 完整页裁剪(普通模式)：iframe 固定 1400px 画布，把 B 站布局锁在稳定档位
+     实测播放器画面 left=41/top=168、尺寸 938×528(16:9)，裁剪窗口以此为基准，无需点宽屏
+     外层 .video-fit 等比缩放适配窄容器 */
   .video-fit {
     width: 100%;
-    max-width: 1178px;
-    aspect-ratio: 1178 / 706;
+    max-width: 938px;
+    aspect-ratio: 938 / 528;
     position: relative;
     overflow: hidden;
     background: #000;
@@ -316,8 +316,8 @@
     position: absolute;
     top: 0;
     left: 0;
-    width: 1178px;
-    height: 706px;
+    width: 938px;
+    height: 528px;
     transform-origin: top left;
     overflow: hidden;
     background: #000;
@@ -325,7 +325,7 @@
   .video-wrapper iframe {
     position: absolute;
     top: -168px;
-    left: -104px;
+    left: -41px;
     width: 1400px;
     height: 900px;
     max-width: none;
@@ -1098,7 +1098,7 @@ function fitVideoWrapper() {
   document.querySelectorAll('.video-fit').forEach(fit => {
     const wrap = fit.querySelector('.video-wrapper');
     if (!wrap) return;
-    const scale = Math.min(1, fit.clientWidth / 1178);
+    const scale = Math.min(1, fit.clientWidth / 938);
     wrap.style.transform = 'scale(' + scale + ')';
   });
 }
