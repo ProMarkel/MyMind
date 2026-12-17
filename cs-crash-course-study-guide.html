@@ -300,11 +300,12 @@
     margin-bottom: 4px;
   }
 
-  /* Bilibili 完整页裁剪：固定 1400px 画布，播放器定位 left=79 top=168，窗口 849×524 */
+  /* Bilibili 完整页裁剪(宽屏模式)：1400px 画布，宽屏播放器 left=104 top=168，窗口 1193×714
+     用户需在嵌入播放器内点一次「宽屏模式」按钮，播放器即精确填满窗口 */
   .video-wrapper {
-    width: 849px;
+    width: 1193px;
     max-width: 100%;
-    height: 524px;
+    height: 714px;
     margin: 0 auto 16px;
     overflow: hidden;
     position: relative;
@@ -313,7 +314,7 @@
   .video-wrapper iframe {
     position: absolute;
     top: -168px;
-    left: -79px;
+    left: -104px;
     width: 1400px;
     height: 900px;
     max-width: none;
