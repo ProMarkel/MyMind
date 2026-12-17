@@ -300,15 +300,26 @@
     margin-bottom: 4px;
   }
 
-  /* Bilibili 完整页裁剪(宽屏模式)：1400px 画布，宽屏播放器 left=104 top=168，窗口 1193×714
+  /* Bilibili 完整页裁剪(宽屏模式)：iframe 固定 1400px 画布，把 B 站布局锁在 left=104/top=168 这一档
+     播放器实测精确尺寸 1178×706，裁剪窗口以此为基准，外层 .video-fit 等比缩放适配窄容器
      用户需在嵌入播放器内点一次「宽屏模式」按钮，播放器即精确填满窗口 */
-  .video-wrapper {
-    width: 1193px;
-    max-width: 100%;
-    height: 714px;
-    margin: 0 auto 16px;
-    overflow: hidden;
+  .video-fit {
+    width: 100%;
+    max-width: 1178px;
+    aspect-ratio: 1178 / 706;
     position: relative;
+    overflow: hidden;
+    background: #000;
+    margin: 0 auto 16px;
+  }
+  .video-wrapper {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 1178px;
+    height: 706px;
+    transform-origin: top left;
+    overflow: hidden;
     background: #000;
   }
   .video-wrapper iframe {
@@ -1048,8 +1059,10 @@ function renderEpisodes() {
         <div class="episode-arrow">▶</div>
       </div>
       <div class="episode-body">
-        <div class="video-wrapper">
-          <iframe id="bilibiliPlayer" src="https://www.bilibili.com/video/BV1JZ4y1i7az?p=${idx + 1}" allowfullscreen loading="lazy" scrolling="no"></iframe>
+        <div class="video-fit">
+          <div class="video-wrapper">
+            <iframe class="bilibiliPlayer" src="https://www.bilibili.com/video/BV1JZ4y1i7az?p=${idx + 1}" allowfullscreen loading="lazy" scrolling="no"></iframe>
+          </div>
         </div>
         <div class="section-label">核心知识点</div>
         <ul class="points-list">${pointItems}</ul>
@@ -1080,8 +1093,24 @@ function checkAnswer(el, feedbackId, chosen, correct) {
   }
 }
 
+// 视频裁剪窗口等比缩放：iframe 固定 1400px 锁住 B 站布局，窗口按容器宽度缩放适配窄屏
+function fitVideoWrapper() {
+  document.querySelectorAll('.video-fit').forEach(fit => {
+    const wrap = fit.querySelector('.video-wrapper');
+    if (!wrap) return;
+    const scale = Math.min(1, fit.clientWidth / 1178);
+    wrap.style.transform = 'scale(' + scale + ')';
+  });
+}
 renderTabs();
 renderEpisodes();
+fitVideoWrapper();
+if (window.ResizeObserver) {
+  const ro = new ResizeObserver(fitVideoWrapper);
+  document.querySelectorAll('.video-fit').forEach(f => ro.observe(f));
+} else {
+  window.addEventListener('resize', fitVideoWrapper);
+}
 </script>
 </body>
 </html>
