@@ -302,15 +302,16 @@
 
   /* Bilibili 完整页裁剪(普通模式)：iframe 固定 1400px 画布，把 B 站布局锁在稳定档位
      实测播放器画面 left=41/top=168、尺寸 938×528(16:9)，裁剪窗口以此为基准，无需点宽屏
-     .video-fit 铺满 episode-body 内容区，左右边界与下方知识点/练习对齐；顶部 16px 留透气间距
+     .video-fit 用负 margin 抵消 episode-body 的左右 padding 并 width:auto 撑满，
+     上/左/右三边全部贴卡片边缘；下方知识点与练习仍保持原有 20px 缩进
      外层等比缩放适配容器宽度（允许 >1 放大以填满更宽的内容区） */
   .video-fit {
-    width: 100%;
+    width: auto;
     aspect-ratio: 938 / 528;
     position: relative;
     overflow: hidden;
     background: #000;
-    margin: 16px 0 16px;
+    margin: 0 -20px 16px;
   }
   .video-wrapper {
     position: absolute;
@@ -343,6 +344,7 @@
     .module-tab { font-size: 12px; padding: 8px 10px; }
     .episode-header { padding: 14px 16px; }
     .episode-body { padding: 0 16px 16px; }
+    .video-fit { margin: 0 -16px 16px; }
   }
 
   /* Embed mode: hide header, expand container for iframe display */
