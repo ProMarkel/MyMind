@@ -219,6 +219,72 @@
 
 <main>
 
+<!-- ===== 2026-12-18 ===== -->
+<section class="day-section" id="day-1218">
+  <div class="day-header" onclick="toggleDay(this)">
+    <h2>📰 每日 AI 动态精选 · 2026年12月18日（周五）</h2>
+    <span class="badge">AI Coding + 具身智能<span class="arrow">▼</span></span>
+  </div>
+  <div class="day-content">
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>Cohere 推出企业级 AI 编码平台 North Code：把编码智能体、安全审查与集中治理打包</h3>
+      <p>12 月 18 日，Cohere 发布企业级 AI 编码平台 <strong>North Code</strong>，将编码智能体、可选的 PR 安全审查和集中治理整合到同一平台，即日起面向企业部署。</p>
+      <ul>
+        <li>支持在专用 Cohere 基础设施上运行，2027 年计划支持本地部署</li>
+        <li>可按人、按团队设置预算上限，并记录每次模型调用的审计日志</li>
+        <li>Cohere 称内部推广数周后，工程师使用量是此前最常用编码工具的 3 倍以上</li>
+      </ul>
+      <blockquote>企业采购编码 Agent，越来越看的不是"谁的基准分高 1 分"，而是能不能管住预算、留下审计、跑在自己的基础设施里。Cohere 把这三件事打包，走的是和 Anthropic 企业治理同一条路。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>UC Berkeley 首次量化"Harness 税"：同一个模型换个壳，账单差 5 倍</h3>
+      <p>arXiv 新论文《HarnessTax》把"选哪个 coding agent"从信仰之争变成可测量的工程问题：<strong>固定模型只换外壳，成功率几乎不变，账单却可能差 5 倍</strong>。</p>
+      <ul>
+        <li>8 个模型 × 3 个生产级 harness（Claude Code、Codex、Pi）× 4 个基准（SWE-bench Lite、Terminal-Bench 2.0/4.0 等）交叉受控实验</li>
+        <li>吃掉 token 的不是模型，而是外壳每次调用都重发的 system prompt、工具定义和累积上下文</li>
+        <li>由 UC Berkeley 与 Arena 团队完成（arXiv:2612.05657），代码与数据集已开源</li>
+      </ul>
+      <blockquote>本质上就是前端 bundle 优化那套思维——每次请求全量重发的"死代码"和状态膨胀，换个名字叫 harness tax 就上了论文。挑工具之前，先算清楚钱花在模型上还是花在外壳上。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>GitHub Copilot 桌面版默认启用 MCP Apps，对话里直接操作外部工具</h3>
+      <p>GitHub Copilot 桌面版 1.8.0 <strong>默认启用 MCP Apps</strong>，开发者可在对话中直接嵌入并操作外部工具的交互界面，已接入 MCP 的工具可无痛升级。</p>
+      <ul>
+        <li>1.8.0 为默认启用，无需手动打开实验开关</li>
+        <li>MCP Apps 让工具不止返回文本，而是把可交互界面嵌进 Copilot 对话流</li>
+        <li>同日 iThome 报道 Redis 工程师 GitHub 账号遭盗、被植入恶意 Actions 窃取 AWS 密钥与套件签名私钥，提醒 MCP/CI 权限边界要收紧</li>
+      </ul>
+      <blockquote>MCP 从"能调用"走到"能看见界面"，体验是进了一步；但同一天 Redis 的供应链事故提醒我们，工具接入面越宽，凭据泄露的口子也越多。便利和安全得一起算。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-embodied">具身智能</span>九部门印发人形机器人产业标准体系建设指南，2028 年前至少 100 项关键标准</h3>
+      <p>12 月 18 日，工信部等九部门印发<strong>《国家人形机器人产业标准体系建设指南（2026 版）》</strong>，目标到 2028 年建成系统科学、协调配套的人形机器人产业标准体系。</p>
+      <ul>
+        <li>完成至少 100 项关键标准制定，开展标准宣贯和实施推广的企事业单位超过 200 家</li>
+        <li>体系含基础共性、类脑与智算、肢体与部组件、整机与系统、应用、安全伦理 6 个部分</li>
+        <li>消息带动 A 股机器人板块异动，十余只个股涨停，巨轮智能封单一度超 385 万手、对应金额超 21 亿元</li>
+      </ul>
+      <blockquote>从 L0–L5 智能化分级到训练场规范，标准正在把"能跑会跳"变成可验收的指标。不过标准落地到采购单还需要时间，今天的涨停更多是情绪，别当成订单。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-embodied">具身智能</span>Physical Intelligence 发布 π1：动作与语言图像视频一起预训练，连续任务时长提升 10.6 倍</h3>
+      <p>12 月 18 日，机器人基础模型厂商 Physical Intelligence 发布新一代具身智能基础模型 <strong>π1</strong>，把机器人动作与语言、图像、视频一起纳入多模态预训练，并开放 API 早期测试申请。</p>
+      <ul>
+        <li>官方自测中，π1 连续完成任务的时间达到上一代的 10.6 倍</li>
+        <li>同日北京人形机器人创新中心预告 12 月 19 日"万物·生"发布会，主题"我造我自己"，现场演示人形机器人参与同型号机器人装配</li>
+        <li>经济日报同日报道：6 台智元精灵 G2 便利店 24 小时完成 1730 项任务，4 台"转正"、2 台进入待观察</li>
+      </ul>
+      <blockquote>π1 把动作塞进多模态预训练方向是对的——具身智能缺的从来不是会走路的本体，而是能跨任务复用的"大脑"。10.6 倍是厂商自测，到了真实车间还得看异常处理的那一课。</blockquote>
+    </div>
+
+  </div>
+</section>
+
 <!-- ===== 2026-12-17 ===== -->
 <section class="day-section" id="day-1217">
   <div class="day-header" onclick="toggleDay(this)">
