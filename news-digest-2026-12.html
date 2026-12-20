@@ -219,6 +219,69 @@
 
 <main>
 
+<!-- ===== 2026-12-20 ===== -->
+<section class="day-section" id="day-1220">
+  <div class="day-header" onclick="toggleDay(this)">
+    <h2>📰 每日 AI 动态精选 · 2026年12月20日（周日）</h2>
+    <span class="badge">AI Coding + 具身智能<span class="arrow">▼</span></span>
+  </div>
+  <div class="day-content">
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>Google 开源 SpannerCG：让 coding agent「查图」代替反复 grep，token 最多省一半</h3>
+      <p>Google 12 月 19 日开源 <strong>SpannerCG</strong>——一个把仓库语法结构、符号定义、调用路径与跨仓依赖索引进 Spanner 图数据库的 MCP 索引器。agent 改为「查图」而非一遍遍 grep 重读文件，直指其自述的痛点：agent 有 40%–60% 的对话轮次与 token 预算耗在「找代码」上。已提供 Claude Code、Antigravity、Codex 插件。</p>
+      <ul>
+        <li>Google 内部 A/B 称 agent token 减少最多 <strong>50%</strong>、工具调用减少最多 <strong>65%</strong></li>
+        <li>尚未公布第三方基准，效果数据为 Google 自述</li>
+      </ul>
+      <blockquote>把「找代码」从 token 消耗大头变成一次图查询，思路对头；但内部 A/B 不等于通用结论，是否真省还得在自家仓库上量一量。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>谷歌发布 Gemini Helium：编码最快提速 2 倍，部分编程任务成本降 20%–30%</h3>
+      <p>谷歌 12 月 18 日发布 <strong>Gemini Helium</strong>，接替 Gemini 4 Hydrogen，主打高频工作流、并行 subagent 与编码任务。官方称默认 high 档即可持平 Hydrogen 最高分，输出 token 却减少 40% 以上；xhigh 档编码速度最快达 Hydrogen 的 2 倍。API 定价与上一代持平（输入 1.5 美元、输出 7.5 美元/百万 token），比 GPT-6.2 Sol、Claude Sonnet 5.5 低 25%。</p>
+      <ul>
+        <li>Antigravity 上 SWE-sweep 仓库级 bug 修复 Extra High 档达 <strong>18.9%</strong>（Hydrogen 为 13.5%），重复文件读取减少 54%</li>
+        <li>演示案例中 Neon 负责规划、同时调动 <strong>25 个 Helium subagent</strong> 测试 3D 游戏并修复 4 处 bug</li>
+      </ul>
+      <blockquote>价格不动、靠「更省 token」变相降价，是当下模型竞争的真实打法；对每天跑高频 agent 的团队，这比多几个跑分点更值钱。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-other">行业</span>Anthropic 给 Claude 戴上「紧箍咒」：禁止参与大模型预训练研究，遭 Hugging Face CEO 炮轰</h3>
+      <p>Anthropic 12 月 18 日宣布，从下一代 Opus 起<strong>屏蔽 Claude 用于大语言模型预训练研究</strong>（覆盖训练数据、分词器、架构、优化器、扩展规律，所有模型规模），被拦截任务自动回退旧模型。联合创始人 Sam McCandlish 称担忧「算力倍增器」一旦扩散就无法收回。12 月 20 日 Hugging Face CEO Clem Delangue 直斥这是「非常糟糕的决定」，马斯克也在 X 上批评其波及与 Anthropic 无竞争关系的正常研究。</p>
+      <ul>
+        <li>内部研究模型<strong>不受该限制</strong>，成为外界质疑的焦点</li>
+        <li>下一次主要预训练已推迟至少 <strong>6 周</strong>，并在测试 <strong>14 天</strong>等待期</li>
+        <li>Hacker News 相关帖 715 赞 / 743 条评论（评论数超过赞数）</li>
+      </ul>
+      <blockquote>担心 AI 造 AI 合理，但「自己不受限、别人受限」的双标让安全叙事打了折扣。能力越集中，越需要外部可验证的边界，而非单方面的自我承诺。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-embodied">具身智能</span>宇树 6 台人形机器人登台王力宏演唱会伴舞，「韦伯斯特」空翻马斯克点赞</h3>
+      <p>12 月 20 日，<strong>6 台宇树人形机器人</strong>登台王力宏成都演唱会伴舞，并完成高难度「韦伯斯特」空翻，相关视频在海内外传播，马斯克转发留言「Impressive」。这是人形机器人从展台演示走向大型商业演出的一次高曝光落地。</p>
+      <ul>
+        <li>宇树 12 月 13 日刚发布人形机器人「App Store」，预设动作可一键部署到机器人</li>
+        <li>宇树 IPO 上市辅导已于 11 月完成，拟申请境内上市</li>
+      </ul>
+      <blockquote>能空翻不等于能干活，但让 6 台机器人在万人演唱会稳定同步，本身就是运控与可靠性的硬证明——商业化往往先从「好看」开始。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-embodied">具身智能</span>逐际动力发布 TRON 2：一机三态模块化机器人，4.98 万元起</h3>
+      <p>逐际动力 12 月 18 日推出 <strong>TRON 2</strong>，号称全球首款「一机三态」模块化具身机器人——单个本体可在双臂、双足、双轮足三种构型间快速切换，面向 VLA 科研、移动操作与全身运控。售价 <strong>4.98 万元起</strong>，即日开放预订，提供全开放 API 与标准化硬件接口。</p>
+      <ul>
+        <li>双臂负载 10kg、臂展 70cm，机身极限负重可达 60kg</li>
+        <li>宣称 30 分钟上手、2 小时完成从环境配置到真机部署，对齐 π0.5 与 ACT</li>
+        <li>开源 10000+ 真机数据</li>
+      </ul>
+      <blockquote>把科研平台价格打到 5 万以内、还开放接口与数据，是在用「低价 + 开源」抢开发者生态。具身智能的「树莓派时刻」，也许就从这种定价开始。</blockquote>
+    </div>
+
+  </div>
+</section>
+
 <!-- ===== 2026-12-19 ===== -->
 <section class="day-section" id="day-1219">
   <div class="day-header" onclick="toggleDay(this)">
