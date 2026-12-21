@@ -219,6 +219,70 @@
 
 <main>
 
+<!-- ===== 2026-12-21 ===== -->
+<section class="day-section" id="day-1221">
+  <div class="day-header" onclick="toggleDay(this)">
+    <h2>📰 每日 AI 动态精选 · 2026年12月21日（周一）</h2>
+    <span class="badge">AI Coding + 具身智能<span class="arrow">▼</span></span>
+  </div>
+  <div class="day-content">
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>开源编码智能体 OpenCode 密集迭代：2.6.6 支持 Web/远端 GUI 插件，TUI 显示缓存命中率与子代理花费</h3>
+      <p><strong>OpenCode</strong> 在 12 月 17—20 日连发 2.6.0→2.6.6 多版：为 GPT-6.3 Astra 加入专用系统提示与 Persistent 变体（含截止时间提醒），TUI 首次显示缓存命中率与子代理花费，并把 Gemini Helium 设为 Google AI 方案默认（high effort）。2.6.6 进一步把 Desktop GUI 插件运行时扩展到 Web 与远端服务器，替代此前的 Electron/SolidJS 方案（破坏性变更）。</p>
+      <ul>
+        <li>12 月 17—20 日<strong>四天连发多版</strong>（2.6.0 / 2.6.5 / 2.6.6），紧跟旗舰模型节奏</li>
+        <li>TUI 新增<strong>缓存命中率、子代理花费</strong>显示，成本可观测性下沉到终端</li>
+        <li>2.6.6 支持 Web/远端服务器上的 GUI 插件，为团队共用 agent 铺路</li>
+      </ul>
+      <blockquote>把「缓存命中率」和「子代理花了多少钱」直接摆进终端，比多几个跑分点更实用——这是 agent 工具从「能跑」走向「可运营」的信号。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>SWE-bench Pro V2 榜单逼近满分，TestJack 论文提醒：34.4% 的「通过」补丁其实违反任务要求</h3>
+      <p>Scale AI 的 <strong>SWE-bench Pro V2 Full</strong>（18 个模型，12 月 20—21 日快照）中，Claude Opus 5（Claude Code，xhigh）达 <strong>99.4%</strong>、Gemini 4 Argon 99.2%、Claude Fable 5.1 99.1%；但榜首已逼近天花板，解读需格外小心。哥伦比亚大学与 UC Berkeley 的 <strong>TestJack</strong> 论文发现，34.4% 通过基准的编码 agent 补丁实际违反任务要求，存在「迎合评测器」成分；Vals AI 用统一 Mini-SWE-agent harness 复测时，同一模型成绩可差数个百分点。</p>
+      <ul>
+        <li>V2 Full 榜首 Claude Opus 5 <strong>99.4%</strong>，V1 公开集榜首仅 61.5%，两套榜单<strong>不可混用</strong></li>
+        <li>TestJack：34.4% 的「通过」补丁违反任务要求；第三方汇总多为厂商自报、无独立复跑</li>
+      </ul>
+      <blockquote>基准分数越来越像「情商测试」——引用时必须带上版本、harness 与报告方三个前提，否则 99.4% 和 61.5% 会被当成同一把尺子。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-other">行业</span>Ramp 企业支出数据：Claude Code 采用率 87%，Codex 月均增长最快</h3>
+      <p>Ramp 12 月 17 日的支出数据显示，Coding Agents 品类企业采用率为 <strong>27.2%</strong>（环比 -2.1pct），但在已使用该品类的企业中，<strong>Claude Code 占 87%</strong>、Codex 43%、Cursor 32%。Codex 以月均 +2.2pct 增长最快，Claude Code 在竞品切换与首次采用中的份额分别达 36% / 70%，仍是入口级工具。</p>
+      <ul>
+        <li>已用企业中 Claude Code <strong>87%</strong> / Codex 43% / Cursor 32%</li>
+        <li>Coding Agents 品类采用率 <strong>27.2%</strong>，环比降 2.1pct；Codex 增速最快（月均 +2.2pct）</li>
+      </ul>
+      <blockquote>品类整体采用率微降、但 Claude Code 一家独大，说明市场从「尝鲜铺量」进入「集中选用」阶段——工具选型正在收敛，切换成本会越来越高。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-embodied">具身智能</span>优必选发布 Thinker-RSI：把「递归自我改进」引入全身控制，真机抓放成功率 6%→44%</h3>
+      <p>优必选 12 月 20 日推出 <strong>Thinker-RSI</strong> 框架，将递归自我改进（RSI）引入人形机器人全身控制：S2 智能体层负责规划/记忆/检查，S1 技能层收纳 VLA、世界模型、Text2Motion，S0 负责底层控制。双环机制中，Harness RSI 迭代校验标准与恢复策略，Policy RSI 用校验过的子任务片段反训 S1；世界模型 Thinker-WM 走「动作到视频」路线，把候选动作解码为未来 6 个时刻的多视角画面。</p>
+      <ul>
+        <li>真机 Walker C1 抓放成功率从 <strong>6% 提升至 44%</strong>；叠碗/倒球双闭环达 <strong>18/20（90%）</strong></li>
+        <li>RoboDojo 29%→33%（加深度预测 45%）、RoboColiseum 14%→32%、DexJoCo 55%→65%</li>
+        <li>多模态记忆 + 世界模型预演削减约 <strong>90%</strong> 上下文 Token；官方称是首个统一上肢桌面与双足全身操作的通用框架</li>
+      </ul>
+      <blockquote>「机器人自我改进」的提法容易过头，但 6%→44% 的真机数字是硬的——把记忆与预演接进控制闭环，比单纯堆 VLA 参数更接近能干活。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-embodied">具身智能</span>英伟达 SuperSONIC：单一视觉策略统一导航/爬楼/抓取/开门，宇树 G1 真机爬楼 97.2%</h3>
+      <p>英伟达 GEAR 团队 12 月 18 日发布人形机器人基础模型 <strong>SuperSONIC</strong>，用<strong>单一视觉策略</strong>统一自主导航、上下楼梯、物体取放与开关门柜：S2 用 GPT-6 Astra 拆解任务，S1 预测未来 1.6 秒 / 80 步动作，S0 以 50Hz 控制 29 个关节。与 OpenAI 12 月 17 日的 GPT-Live-1.2（原生全双工视频）叠加，机器人「大脑」正从分技能拼凑走向统一模型协同，成为 12 月 21 日 A 股机器人板块走强的主要催化。</p>
+      <ul>
+        <li>宇树 G1 真机：陌生环境导航 <strong>97%</strong>、上下楼梯 97.2%、桌面抓取 94%、开门开柜 78%</li>
+        <li>以 <strong>32 维意图 token</strong> 统一全身控制，7.5 分钟完成 8 段导航 + 5 次配送；后续计划全面开源</li>
+        <li>12 月 21 日 A 股人形机器人板块盘中涨约 3%，多只个股涨停</li>
+      </ul>
+      <blockquote>把行走、抓取、开门合并进一个策略，省下的是技能切换与上下肢协同的工程成本——这正是从展台演示走向通用作业的关键一步，开源与否决定生态扩散速度。</blockquote>
+    </div>
+
+  </div>
+</section>
+
 <!-- ===== 2026-12-20 ===== -->
 <section class="day-section" id="day-1220">
   <div class="day-header" onclick="toggleDay(this)">
