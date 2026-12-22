@@ -219,6 +219,69 @@
 
 <main>
 
+<!-- ===== 2026-12-22 ===== -->
+<section class="day-section" id="day-1222">
+  <div class="day-header" onclick="toggleDay(this)">
+    <h2>📰 每日 AI 动态精选 · 2026年12月22日（周二）</h2>
+    <span class="badge">AI Coding + 具身智能<span class="arrow">▼</span></span>
+  </div>
+  <div class="day-content">
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>Anthropic 发布 Claude Opus 5.6 / Sonnet 5.6：编码登顶 FrontierCode 2.0，价格不变、Claude Code 用量翻倍</h3>
+      <p>Anthropic 于美东时间 12 月 21 日发布 <strong>Claude Opus 5.6</strong> 与 <strong>Sonnet 5.6</strong>，在编码、空间推理与科研等多项测试中超越 GPT-6.3 Astra，甚至反超自家定位更高的 Fable 5.2，<strong>API 定价维持上代不变</strong>，Sonnet 5.6 直接成为免费版默认模型。两款模型上下文统一为 100 万 token、知识截止 2026-10、思考强制开启；因触及内部 CB-2 生化风险门槛，官方曾推迟 Opus 5.6 全面发布并配套高风险请求分流降级机制。12 月 21 日至 2027 年 1 月 3 日，Claude 与 Claude Code 用量上限最高提升至<strong>原来的 2 倍</strong>。</p>
+      <ul>
+        <li>FrontierCode 2.0 Main：Opus 5.6 <strong>57.6%</strong>（+10.3pct，领先 GPT-6.3 Astra 44.1%），Sonnet 5.6 达 52.1%</li>
+        <li>AA 智能指数 v5.1：Opus 5.6 <strong>65 分</strong>（上代 55、Fable 5.2 62、GPT-6.3 Astra 61）；Terminal-Bench 4.1 为 73% / 67.9%</li>
+        <li>单题编码成本 Opus 5.6 仅 <strong>3.12 美元</strong>（Fable 5.2 为 14.19 美元）；RoboDojo Sim 39.4%→82.2%</li>
+      </ul>
+      <blockquote>半价模型打出越级成绩、价格却纹丝不动——前沿智能的「折旧速度」已快到六周一代，选型时别再为品牌溢价买单。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>OpenAI 推出 Voyager 计划首批开放 GPT-Ada：48 小时自主写出扑克机器人，击败 GTO Wizard</h3>
+      <p>OpenAI 推出 <strong>Voyager 计划</strong>，面向少数企业与研究机构开放尚未公开发布的前沿模型，首批可用模型为 <strong>GPT-Ada</strong>，可通过 Codex、OpenAI API 及合作方平台调用，应用方向覆盖芯片设计、内核优化、机器人控制与复杂软件工程，需申请加入。公开案例中，GPT-Ada 在 <strong>48 小时内自主构建</strong>单挑无限注德州扑克机器人，在 5 万手对局中以 2.1 bb/100 击败 GTO Wizard v2，并解决了研究者 Noam Brown 此前放弃的下注尺度优化问题。</p>
+      <ul>
+        <li>首批模型 GPT-Ada 经 <strong>Codex / API / 合作平台</strong>开放，采用申请制准入</li>
+        <li>48 小时自主构建扑克机器人，5 万手对局 <strong>2.1 bb/100</strong> 击败 GTO Wizard v2</li>
+      </ul>
+      <blockquote>把「未发布的前沿模型」变成可申请的企业专属能力，是 OpenAI 在开放与管控之间找的新平衡点；用 coding agent 去啃研究者放弃的问题，比刷榜更能说明自主科研的成色。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>JFrog 披露近 5000 个伪造 AI 智能体技能：刷安装量上榜，Windows 端静默下载窃密程序</h3>
+      <p>安全厂商 <strong>JFrog</strong> 披露，技能分发平台 skills.sh 上至少有 <strong>4,980 个伪造的 AI 智能体技能</strong>，通过刷高安装量进入目录榜单，并在 Windows 设备上静默下载信息窃取程序。这是继此前 Claude Code 扩展市场投毒之后，agent 技能/插件供应链的又一次大规模污染，直接影响编码智能体的扩展生态。</p>
+      <ul>
+        <li>至少 <strong>4,980 个</strong>伪造技能借刷量进入目录榜单</li>
+        <li>在 Windows 设备上<strong>静默下载信息窃取程序</strong></li>
+      </ul>
+      <blockquote>安装量不等于可信度——智能体技能正成为新的供应链攻击面，装插件前核对发布源、权限与代码，比看下载数靠谱得多。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-embodied">具身智能</span>紫东太初开源 4B 具身基座模型 ZDTaichu5.1-4B：一套基座指挥不同品牌机器人</h3>
+      <p>国内 <strong>紫东太初</strong>发布并开源 <strong>4B 多模态具身基座模型 ZDTaichu5.1-4B</strong>，参数量减半，采用 <strong>Code-as-Policy 闭环执行</strong>与失败经验自提升机制，目标是用同一套基座模型指挥不同品牌、不同形态的机器人。小参数加开源的组合，降低了团队在自有硬件上开展具身智能试验的门槛。</p>
+      <ul>
+        <li>参数减半至 <strong>4B</strong>，多模态具身基座，选择开源发布</li>
+        <li><strong>Code-as-Policy</strong> 闭环执行 + 失败经验自提升</li>
+        <li>面向<strong>跨品牌、跨形态</strong>机器人统一指挥</li>
+      </ul>
+      <blockquote>把「代码」当作 action 的接口、再用开源把门槛压到 4B，这条路和 coding agent 的产物形态天然同构——具身智能的规模化，或许就藏在软件工程范式里。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-embodied">具身智能</span>具身智能同日双事件：北京中试平台实现「机器人造机器人」，苏州具身人形峰会开幕</h3>
+      <p>在 2026 北京人形机器人创新中心全球生态伙伴大会上，CTO 唐剑表示北京人形中试验证平台已实现真正的<strong>「机器人造机器人」</strong>——天轶轮臂机器人正执行天工 3.0 人形机器人的部件组装，任务涵盖芯片插入、精细螺丝抓取放置与背部电池安装，对精度力控与长时稳定运行要求很高。同日，<strong>第三届中国具身智能与人形机器人创新峰会</strong>在苏州举行（12 月 22—23 日），聚焦具身大脑 AI 算法、小脑运动控制、核心零部件与特种高危作业等全产业链。</p>
+      <ul>
+        <li>北京中试平台：机器人完成天工 3.0 的<strong>芯片插入、精细螺丝放置、背部电池安装</strong></li>
+        <li>苏州峰会 12 月 22—23 日举行，覆盖<strong>具身大脑—小脑—零部件—量产落地</strong>全链路</li>
+      </ul>
+      <blockquote>让机器人去造机器人，是量产叙事里最有说服力的一环——它把展台演示变成可复制的产能，比再多的翻跟头更接近产业化的真问题。</blockquote>
+    </div>
+
+  </div>
+</section>
+
 <!-- ===== 2026-12-21 ===== -->
 <section class="day-section" id="day-1221">
   <div class="day-header" onclick="toggleDay(this)">
