@@ -219,6 +219,72 @@
 
 <main>
 
+<!-- ===== 2026-12-23 ===== -->
+<section class="day-section" id="day-1223">
+  <div class="day-header" onclick="toggleDay(this)">
+    <h2>📰 每日 AI 动态精选 · 2026年12月23日（周三）</h2>
+    <span class="badge">AI Coding + 具身智能<span class="arrow">▼</span></span>
+  </div>
+  <div class="day-content">
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>Anthropic 披露 AI 自研飞轮：Claude 主导 51% 内部 AI 研发、合并代码近 100% 由智能体完成</h3>
+      <p>Anthropic 公布内部 AI 研发自动化报告，称 Claude 已主导公司 <strong>51% 的 AI 研发工作</strong>，且<strong>几乎所有合并的代码修改任务都由智能体完成</strong>；Claude Code 负责人 Boris Cherny 同步发长文称「我们正步入软件奇点」，模型可独立完成的任务时长已从 2025 年 3 月的约 50 分钟增至 <strong>30—40 小时</strong>，他自己已一年多没手写代码。与此同时，12 月 3 日完成训练的内部模型 <strong>Model 8</strong> 被施加 14 天等待期，仅允许用于安全相关研究，以放缓递归自我改进（RSI）。</p>
+      <ul>
+        <li>Claude 主导 <strong>51%</strong> 内部 AI 研发；约 <strong>75%</strong> 分析与构建类任务达 AL4 或更高，决策类仅 14%</li>
+        <li>研究员中位 AI 智能体开销约为今年 1 月的 <strong>100 倍</strong>；11 月人均产出代码量约为 2021—2024 年均值的 <strong>150 倍</strong></li>
+        <li>首个 14 天等待期使能力类研究调用占比由上代同期的约 <strong>12% 降至 0.3%</strong>（降幅约 98%），Model 8 在 AI 研究与芯片内核编写上取得前沿突破</li>
+      </ul>
+      <blockquote>软件奇点不是模型比人聪明，而是构建速度超过了规划速度——瓶颈正在从写代码转向需求定义与验收；而靠「员工自觉 + 智能体核验」的等待期能否真拦住 RSI，仍是悬而未决的问题。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>Kimi K3.2 Flash 全量上线：1M 上下文、原生多模态，API 输入仅 2 元/百万 Token 并登陆 Kimi Code</h3>
+      <p>月之暗面首款 Flash 模型 <strong>Kimi K3.2 Flash</strong> 于 12 月 22 日发布、23 日起陆续覆盖 Kimi Work、<strong>Kimi Code</strong>、Kimi.com 与 App 全量用户，主打高吞吐、低延迟的日常任务，并可担任 K3.1 Pro 的并行子代理，承担代码库探索、代码修改与测试验证。模型保持 100 万 token 上下文与原生图片、视频输入，已在华为昇腾 950DT、平头哥真武 890 等国产芯片上完成优化适配，API 与模型权重将在未来数周开放。</p>
+      <ul>
+        <li><strong>100 万 token</strong> 上下文、原生图片/视频输入；API 输入 <strong>¥2 / 输出 ¥8 / 缓存命中 ¥0.04</strong>（每百万 token，输出较 K3.1 Pro 的 68 元降约 88%）</li>
+        <li>Agent Arena Index 帕累托前沿 Max 档 <strong>1245 分</strong>登顶开放权重模型，单任务中位成本 <strong>0.33 美元</strong>（较前代降 78%）</li>
+        <li>官方列出三项局限：回答易过长、Max 档易过度思考、偶尔探索任务范围外的文件目录</li>
+      </ul>
+      <blockquote>把子代理的价格锚打到 2 元/百万 token，「旗舰负责规划 + Flash 并发执行」正在成为多智能体编码的默认配比；但官方自曝的越界探索也提醒：便宜的模型更要用 AGENTS.md 和沙箱划边界。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>编码智能体工作流开始「可迁移、可续跑」：Antigravity 一键导入 Claude Code 配置，Claude 上线 Saved Logins</h3>
+      <p>Google Antigravity 文档上线「<strong>Migrate from Claude Code</strong>」，可在 App 内直接导入 MCP 服务器、skills、slash commands、自定义 subagents 与 <strong>CLAUDE.md</strong>，无需先用 CLI，<code>~/.claude/plugins/</code> 下的插件也可用一条命令选装；客户端已登陆 Android 与 iOS。Anthropic 则宣布 Claude「<strong>保存登录</strong>」进入 beta，可保存常用网站凭据并在任务需要登录时自行登入（默认每次需 passkey 批准），Messages API 同步公测 <strong>resumable messages</strong>，响应触及输出 token 或时间上限时可从停止处继续。</p>
+      <ul>
+        <li>Antigravity 支持导入 <strong>MCP / skills / slash commands / subagents / CLAUDE.md</strong>，覆盖移动端远程盯任务</li>
+        <li>Claude Saved Logins 面向美国 Pro/Max/Ultra 逐步推出，支持 Mac（macOS 15+）、iOS、网页与 Claude Duet；密码仅发往网站登录页、不进聊天内容</li>
+        <li>Messages API <strong>resumable messages</strong> 公测，长任务不再因单次响应上限中断</li>
+      </ul>
+      <blockquote>配置和登录态都能被一键搬走，工具锁定感正在下降——真正留住开发者的会是任务轨迹、评测基线与协作上下文，而不是某个 CLI 本身。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-embodied">具身智能</span>Figure 启用「The Loop」：400 台人形机器人以 5 分钟一轮闭环开展真实世界强化学习</h3>
+      <p>美国人形机器人企业 Figure 公布大规模真机强化学习研究设施 <strong>The Loop</strong>，<strong>400 台 Figure 03</strong> 在模拟厨房工位全天候自主完成洗碗与装载洗碗机任务。每约 <strong>5 分钟</strong>，全队将成功与失败经验统一上传，Figure 用这些数据微调最大共享模型，再通过 OTA 把更新后的策略同步回全部机器人；凭借同构工位与集群规模，团队可分组并行测试不同学习算法与奖励设置，把真实进步从噪声中分离出来。</p>
+      <ul>
+        <li><strong>400 台</strong> Figure 03 全天候运行，全自主 Helix 模型执行洗碗机装填全流程</li>
+        <li>约 <strong>5 分钟</strong>一轮「上传成败数据 → 微调最大共享模型 → OTA 下发策略」闭环</li>
+        <li>官方<strong>未公布成功率、成本与学习曲线</strong>；对照 Helix 2.5 此前在 30 户未见家庭 420 次试验完成 237 次（约 56%）</li>
+      </ul>
+      <blockquote>把「单机演示」升级成「集群统计实验」，5 分钟闭环才是真机数据飞轮最关键的工程一步；但统一工位与千差万别的真实家庭之间的分布差，目前还没有被任何数据填平。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-embodied">具身智能</span>政策与落地共振：八部门支持民企发起具身智能重大项目，Counterpoint 预计 2035 年物理 AI 设备超 3500 万台</h3>
+      <p>国家发改委等八部门联合印发实施方案，明确支持民营企业主动谋划发起<strong>人工智能、集成电路、具身智能</strong>等领域重大项目，符合条件可按程序列为国家重大项目，消息带动 12 月 23 日港股物理 AI 概念集体走强。同日 Counterpoint 报告指出，CES 2027 上机器人与物理 AI 将成为焦点，商业化关键在零部件成本、可靠性、续航与规模化产能而非模型效果。工人日报随工信部调研行实地探访北京中关村全家便利店，银河通用 Galbot G1 已「上岗」半年多，其太空舱已覆盖全国近 50 个城市。</p>
+      <ul>
+        <li>八部门方案：民企可牵头 <strong>AI / 集成电路 / 具身智能</strong> 等国家重大项目，扩大基础设施参与范围</li>
+        <li>Counterpoint：2035 年全球物理 AI 设备出货超 <strong>3500 万台</strong>，2025 年起 CAGR <strong>29%</strong></li>
+        <li>银河通用：近 <strong>50 城</strong>部署 <strong>200+ 太空舱</strong>；重载机器人 Galbot S1 可循环搬运 <strong>50 公斤</strong>货箱并自主充电</li>
+      </ul>
+      <blockquote>政策给「入场券」、机构给「时间表」，但一线真实节拍仍是便利店卖烤肠慢于人类、工厂整体处于探索期——落地发令枪已响，跑得稳比跑得快更重要。</blockquote>
+    </div>
+
+  </div>
+</section>
+
 <!-- ===== 2026-12-22 ===== -->
 <section class="day-section" id="day-1222">
   <div class="day-header" onclick="toggleDay(this)">
