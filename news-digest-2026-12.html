@@ -219,6 +219,72 @@
 
 <main>
 
+<!-- ===== 2026-12-26 ===== -->
+<section class="day-section" id="day-1226">
+  <div class="day-header" onclick="toggleDay(this)">
+    <h2>📰 每日 AI 动态精选 · 2026年12月26日（周六）</h2>
+    <span class="badge">AI Coding + 具身智能<span class="arrow">▼</span></span>
+  </div>
+  <div class="day-content">
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>英伟达开源 nano-code2video 与 nano-skill：用代码生成可编辑 3D 场景，Token 费用降近七成</h3>
+      <p>英伟达研究员宣布开源 AI 智能体 <strong>nano-code2video</strong>，可直接通过代码在 Blender 中生成<strong>可编辑</strong>的 3D 场景，并配套开源常驻技能 <strong>nano-skill</strong>。团队结合 GPT-6.3 Astra 演示了一段拉力赛车视频，多个智能体从底盘开始搭建整车、模拟轮胎物理与挡风玻璃擦拭细节；区别于事后精简代码库的 Nanolize，nano-skill 主张从第一行代码起就控制开销。</p>
+      <ul>
+        <li>演示动用 <strong>515 个智能体</strong>、连续运行 <strong>33 小时</strong>，消耗 <strong>62.8 亿 token</strong>、花费 <strong>4,518.60 美元</strong></li>
+        <li>搭配 GPT-6.3 Astra 时 nano-skill 可<strong>降低 69.3% 词元费用、减少 51% 代码量</strong>，画质不受影响</li>
+        <li>nano-skill 与相关代码已在 GitHub 开源</li>
+      </ul>
+      <blockquote>「从第一行代码就写精简」比事后重写更符合 Agent economics：当智能体按 token 计费，代码风格本身就是成本项。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>Claude Code 之父公开 12 条新工作流：95% 工作在 Projects，危险命令拦截率 89% 远超人工</h3>
+      <p>Anthropic 的 Boris Cherny 在公开「软件奇点」长文后，又发布 12 项最新 Claude Code 工作流，浏览量迅速突破 <strong>350 万次</strong>。核心变化是从逐个终端手动盯着，转向把大任务交给云端 Projects 与 Auto 模式下的独立会话，并用仓库内的 <code>verify</code> Skill 让 Claude 端到端自测；他称自己已一年多未手写代码，团队长期路线图也被动态迭代取代。</p>
+      <ul>
+        <li><strong>95% 的工作在 Projects 完成</strong>，其余 5% 通过 Slack；全部使用 Auto 模式由另一个 Claude 判定工具放行</li>
+        <li>危险命令拦截率 <strong>89%</strong>，人工仅 <strong>13.6%</strong>；Anthropic 内部代码评审与 PR 审批大多已由 Claude 完成</li>
+        <li>12 条建议中唯一一年未过时的一条：给智能体配好<strong>自我验收手段</strong>（模拟器 / Chrome 扩展 / Docker）</li>
+      </ul>
+      <blockquote>提示词从「规定步骤」转向「只定目标 + 明确验收指标」，这比任何新模型版本号都更值得工程团队照抄。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>OpenAI 二次重置 Codex/ChatGPT 额度，12 月已连发 8 版密集迭代</h3>
+      <p>OpenAI 核心产品与平台负责人、Codex 负责人 Thibault Sottiaux 于 12 月 26 日宣布，已在太平洋时间 25 日下午完成一轮额度重置，并承诺在<strong>北京时间 27 日早 8 点前</strong>完成第二次重置。此前 GPT-6.3 Astra 上线后用量激增，Codex 整个 12 月已发布 <strong>8 个版本</strong>（0.175.0→0.179.0），新增脚本化云端任务、<code>/goal</code> 持久模式与月度支出追踪。</p>
+      <ul>
+        <li>12 月 8 个版本：<strong>codex exec --cloud</strong> 从脚本运行/续跑云端任务、新对话默认 GPT-6.3 Astra</li>
+        <li>Windows 端开放 <code>/agents</code> 集成与 ChatGPT 插件；<code>/status</code> 增加<strong>月度费用 70% / 85% 预警</strong></li>
+        <li>重置仅恢复公告覆盖的额度，不改变套餐本身的 5 小时与每周窗口限额</li>
+      </ul>
+      <blockquote>「手动重置之神」成了高频梗，背后是旗舰模型把 coding agent 的算力消耗推到了套餐设计承受范围之外。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-embodied">具身智能</span>德国批准特斯拉收购精密机床厂埃马克部分资产，补齐 Optimus 量产上游</h3>
+      <p>德国联邦卡特尔局批准特斯拉收购有近 160 年历史的精密机床「隐形冠军」<strong>埃马克（EMAG）</strong>部分资产，涵盖高精度机床、生产系统、激光加工设备、相关知识产权及人员，马斯克已确认交易用于人形机器人量产。埃马克设备可批量加工<strong>谐波减速器柔轮、行星滚柱丝杠</strong>等机器人核心精密零件，特斯拉此前已用其机床试制 Optimus 关节部件。</p>
+      <ul>
+        <li>标的覆盖<strong>高精度机床、激光加工设备、知识产权与团队</strong>，直指机器人核心精密零件制造</li>
+        <li>按规划弗里蒙特一代 Optimus 产线设计年产能 <strong>100 万台</strong>，得州二代目标 <strong>1,000 万台</strong></li>
+        <li>马斯克回应：「要制造那些用来制造机器的机器，也需要大量的机器……」</li>
+      </ul>
+      <blockquote>人形机器人竞争正从「本体发布会」下沉到机床与减速器产线——谁掌握制造母机，谁才握得住量产良率与成本。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-embodied">具身智能</span>深圳产线跑出 99% 上料成功率，人形机器人进入「经营验证」与洗牌期</h3>
+      <p>中国证券报报道，深圳人形机器人从实验室走向工厂一线：<strong>乐聚智能「夸父」</strong>已在兆丰股份生产线 15 台并行作业，完成 10 余个动作序列保持稳定抓取；宇树 <strong>G1-D</strong> 也在汽配厂试点上下料，依托 Code Agent 与具身模型少量数采快速换产。与此同时，英国《金融时报》指出 2026 年中国人形机器人出货预计超 5 万台，但过去两年已有近 30 家公司倒闭，行业进入以节拍、良率、复购论胜负的阶段。</p>
+      <ul>
+        <li>乐聚夸父 15 台在<strong>15 个工位、10 余种零件</strong>上料成功率 <strong>99%</strong>，单次循环 <strong>&lt;26 秒</strong>，单月采集超 <strong>4 万条</strong>数据</li>
+        <li>宇树 G1 单款累计出货约 <strong>1–2 万台</strong>居全球首位，G1-D 工业落地效率与稳定性仍待完善</li>
+        <li>北京人形给出物流分拣 <strong>1,500 件/小时、成功率 95%+</strong>；客户开始用 MTBF、MTTR、节拍达成率采购</li>
+      </ul>
+      <blockquote>出货量破五万台与两年倒近三十家同时发生，恰恰说明「能演示」的红利结束了，「能算账」的周期开始了。</blockquote>
+    </div>
+
+  </div>
+</section>
+
 <!-- ===== 2026-12-25 ===== -->
 <section class="day-section" id="day-1225">
   <div class="day-header" onclick="toggleDay(this)">
