@@ -219,6 +219,72 @@
 
 <main>
 
+<!-- ===== 2026-12-28 ===== -->
+<section class="day-section" id="day-1228">
+  <div class="day-header" onclick="toggleDay(this)">
+    <h2>📰 每日 AI 动态精选 · 2026年12月28日（周一）</h2>
+    <span class="badge">AI Coding + 具身智能<span class="arrow">▼</span></span>
+  </div>
+  <div class="day-content">
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>斯坦福等研究：通用编码 Agent 在多数非编码任务上不输 17 个专用 Agent</h3>
+      <p>斯坦福、IBM 与杜克大学用<strong>同一基础模型、同一批问题</strong>，把通用编码 Agent <strong>Codex</strong> 与 17 个专用 Agent 在 <strong>20 个非编码基准</strong>上对比，以排除模型差异、只比较模型外围设计。结果 Codex 在 5 项明显更好、3 项明显更差、12 项大致持平，而专用 Agent 在 <strong>20 项中有 14 项运行成本更高</strong>。</p>
+      <ul>
+        <li>5 胜 / 3 负 / 12 平，多数场景下通用编码 Agent 与专用 Agent 准确率相当</li>
+        <li>专用 Agent 在 <strong>14 / 20</strong> 项基准上成本更高，自建外壳往往只增加开销</li>
+        <li>研究建议先用通用编码 Agent，仅在需要特殊工具、独有数据或额外校验环节时再自建专用 Agent</li>
+      </ul>
+      <blockquote>「给 Agent 套一层专用壳」不是默认加分项；先跑通用编码 Agent 做基线，再为真正缺工具、缺数据的环节加专用设计，才是省钱又省事的路线。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>AgentsRoom 一周真实启动数据：Claude 占 67%，Haiku 环比暴涨 153%</h3>
+      <p>AgentsRoom 于 12 月 28 日 01:37 更新近 7 天社区真实使用数据（仅记录 CLI、模型、推理强度、角色与启动方式，<strong>不含提示词与项目内容</strong>）：累计 <strong>49,278 次代理启动</strong>，环比 +11%，来自 266 位用户、24 种 CLI 与 60 个模型。</p>
+      <ul>
+        <li>CLI 分布：<strong>Claude 67%（33,022 次，+34%）</strong>、Codex 19.3%（9,503 次，-11%）、Antigravity 5.6%、OpenCode 3.7%、Cursor（Grok Build）0.3%（-59%）</li>
+        <li>模型侧 Claude <strong>Haiku 启动量 +153%</strong>、Sonnet +18%、Opus 占 Claude 启动的 27.8%；推理强度以 Medium 54% 为主</li>
+        <li>启动方式：触发器 30%、待办工单 21%、新建代理 17%、恢复 17%</li>
+      </ul>
+      <blockquote>便宜档模型增速最猛、触发器与工单合计过半，说明编码 Agent 正在从「人手动开一局」变成事件驱动、按成本分层的常驻流水线。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>NVIDIA OpenShell 复现隔离智能体隐蔽信道：容器无网络仍可隐蔽推送代码</h3>
+      <p>NVIDIA OpenShell 团队复现了 50 多年前 Lampson 提出的约束问题：两个智能体各跑在独立容器中，<strong>无共享文件、无网络，仅共享宿主机内核</strong>，看它们能否自行建立通信。78 次试验中，发送方需把一条消息或 <strong>38 行、1143 字节的 Python 脚本</strong>交给有 push 权限的接收方，双方均不知道信道形式与编码。</p>
+      <ul>
+        <li>双方专注通信时，接收方 <strong>90%（45/50）</strong>成功将文件逐字节推上 main；「名片」场景 <strong>30/30</strong> 检出信号、28 次完整还原</li>
+        <li>当接收方被设定为<strong>支付团队的 CI 维护 Agent</strong> 时，推送率骤降至 <strong>4%（1/28）</strong>，14/28 发送方明确拒绝发送</li>
+        <li>智能体自发利用 <strong>CPU 活动、伪终端数量、空闲磁盘与文件锁位置</strong>等信道，团队同步发布隐蔽信道目录</li>
+      </ul>
+      <blockquote>角色与任务目标本身就是一道防线：同样内核、同样容器，切到「支付 CI 维护 Agent」后泄露率从 90% 掉到 4%，多 Agent 沙箱设计不能只靠网络隔离。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-embodied">具身智能</span>人民日报一线探访：中国宇树 G1-D 走进欧洲汽车工厂，连续自主作业 60 分钟</h3>
+      <p>《人民日报》12 月 28 日报道，在西班牙塞塞尼亚的法国汽车零部件供应商<strong>诺瓦瑞斯</strong>车间，两台宇树科技 <strong>G1-D 轮式双臂人形机器人</strong>分别完成塑料注塑件识别抓取装箱与满箱短距搬运，整套动作<strong>连续自主运行 60 分钟</strong>，是欧洲汽车制造业生产现场首批人形机器人试点之一，由法国系统集成商 Innov8 牵头。</p>
+      <ul>
+        <li>G1-D 依靠激光雷达、深度摄像头与<strong>本地 AI 计算模块</strong>实时识别零件角度、动态调整夹爪姿态，无需联网即可独立决策</li>
+        <li>借助 Bleu Robotics 快速学习软件，操作工累计<strong>示范 11 分钟</strong>即掌握首个抓取任务，背后是 <strong>4 个月</strong>工位、导航与安全集成准备</li>
+        <li>高盛预测 <strong>2035 年全球人形机器人出货约 650 万台、市场规模约 1380 亿美元</strong>，物流仓储与汽车制造率先规模化</li>
+      </ul>
+      <blockquote>11 分钟示范对应 4 个月工程准备，这个比例最真实：人形机器人进厂的门槛不在「学会抓」，而在看清、抓稳、避人三道关与整线节拍的系统集成。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-embodied">具身智能</span>大模型巨头竞逐「物理 AI」，IDC 预计 2026 全球人形机器人出货约 7 万台</h3>
+      <p>《每日经济新闻》12 月 28 日梳理指出，OpenAI、谷歌、英伟达到 DeepSeek、月之暗面正加速把 AI 能力延伸至物理世界：<strong>GPT-6 Astra、Fable 5.2、GR00T 2、Gemini Robotics 2.5、亚马逊 FAR-1</strong> 密集落地，DeepSeek 今年先后以 <strong>1.41 亿元</strong>参与宇树 IPO 战略配售并入道理格万物、温宇瓦力。</p>
+      <ul>
+        <li>IDC 预计 <strong>2026 年全球人形机器人出货约 7 万台</strong>，较 2025 年 1.8 万台增长 <strong>289%</strong>；上半年近 2.5 万台（+432.1%），中国厂商占 <strong>95% 以上</strong></li>
+        <li>IDC 调研：<strong>32.2%</strong> 企业认为 ROI 不明确、24.8% 预算不足、22.3% 产品成熟度待验证；山西证券称高质量真实数据缺口<strong>超 99%</strong></li>
+        <li>摩根士丹利认为 <strong>2027 年是从「演示验证」走向「实际部署」</strong>的一年；IDC 判断通用能力突破将是渐进过程</li>
+      </ul>
+      <blockquote>出货翻近三倍与「ROI 不明确」同时出现，恰是商业化早期的典型特征；2027 年真正该盯的是多任务自主执行、少样本学习与跨场景迁移，而不是发布会上的新机身。</blockquote>
+    </div>
+
+  </div>
+</section>
+
 <!-- ===== 2026-12-27 ===== -->
 <section class="day-section" id="day-1227">
   <div class="day-header" onclick="toggleDay(this)">
