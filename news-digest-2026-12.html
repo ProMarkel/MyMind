@@ -219,6 +219,72 @@
 
 <main>
 
+<!-- ===== 2026-12-29 ===== -->
+<section class="day-section" id="day-1229">
+  <div class="day-header" onclick="toggleDay(this)">
+    <h2>📰 每日 AI 动态精选 · 2026年12月29日（周二）</h2>
+    <span class="badge">AI Coding + 具身智能<span class="arrow">▼</span></span>
+  </div>
+  <div class="day-content">
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>OpenAI Codex Cloud 上线 iPhone/iPad 应用实时预览，免配 Xcode</h3>
+      <p>OpenAI 于 12 月 29 日凌晨宣布，<strong>Codex Cloud 新增 iPhone 与 iPad 应用的实时交互预览</strong>：用户在电脑或手机上描述想做的应用，即可在聊天旁边聊边试、随时让 Codex 接着改。预览在<strong>浏览器中运行</strong>，由自研 swift-preview 把 Swift 代码编译为 WebAssembly，仅支持 SwiftUI 的一个子集。</p>
+      <ul>
+        <li>面向拥有 <strong>Codex Cloud 访问权限的 ChatGPT Plus、Pro、Business</strong> 用户，首次需先在桌面端或网页端创建并发布云环境</li>
+        <li>预览跳过 Xcode 工程设置、软件包依赖与资源目录；原生<strong>构建、签名与安装到真机仍需一台装有 Xcode 的 Mac</strong></li>
+        <li>开发者从社区文档中翻出 <code>iphone-ipad-apps-and-games</code> 技能说明，要求打包前逐字节核对 Swift 文件与预览所用文件一致</li>
+      </ul>
+      <blockquote>把「能亲手摸到可用原型」提前到手机端，确实能省下好几轮改错方向的工夫；但离上架仍隔着 Xcode，别把实时预览当成交付。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>AWS 推出 Bedrock Managed Agents for OpenAI 预览版，托管运行 Codex harness</h3>
+      <p>亚马逊云科技发布 <strong>Amazon Bedrock Managed Agents for OpenAI（BMA）</strong>预览版，把 OpenAI <strong>Codex 的智能体运行循环作为托管能力</strong>跑在 Bedrock 上。该服务支持构建长时有状态智能体，将推理与会话状态保留在 Bedrock 平台，工具执行则由用户自控算力承载。</p>
+      <ul>
+        <li>推理与会话状态由 <strong>Bedrock 托管</strong>，工具执行留在用户侧算力，兼顾状态管理与工具控制权</li>
+        <li>直接复用 OpenAI Codex harness，无需自建长时智能体调度与状态持久化基础设施</li>
+        <li>目前处于<strong>预览阶段</strong>，与 AWS 近期密集推进的 AgentCore、Bedrock 治理能力形成配套</li>
+      </ul>
+      <blockquote>云厂商开始把「编码智能体运行时」当基础设施来卖，竞争焦点正从模型本身转向有状态会话、工具边界与审计治理。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>官方预警：境内发现伪装 Windows 服务的 AI 开发环境木马，窃取编程助手凭据</h3>
+      <p>国家计算机病毒应急处理中心等机构依托国家计算机病毒协同分析平台，在境内发现针对 <strong>Windows 平台人工智能开发环境</strong>的木马病毒。该木马伪装成 Windows 系统服务长期驻留，利用本机 CPU 与 GPU 算力恶意挖矿，并窃取<strong>流行 AI 编程助手与浏览器</strong>中保存的登录凭据。</p>
+      <ul>
+        <li>可运行 <strong>7 款挖矿程序</strong>、挖掘 <strong>30 余个币种</strong>，并窃取 <strong>18 款浏览器</strong>及即时通信软件凭据</li>
+        <li>社区转述点名 Claude Code、Cursor IDE、Telegram 与 Discord 等目标，<strong>官方通报正文未逐一具名</strong>，具体覆盖范围以技术分析为准</li>
+        <li>采用 ConfuserEx 代码保护、敏感数据二次加密、延时休眠、伪造签名证书、进程镂空加载与多级持久化对抗检测</li>
+      </ul>
+      <blockquote>AI 编程助手本地留存的凭据已成高价值攻击面；开发机不能再按「普通办公电脑」防护，得按生产密钥库的标准管。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-embodied">具身智能</span>腾讯混元发布物理智能体 Hypa：复用 Claude Code/Codex 脚手架操控机器人</h3>
+      <p>腾讯混元公布物理世界智能体框架 <strong>Hypa 及 Hy4-Hypa 模型</strong>，不另起机器人专属智能体框架，而是<strong>直接复用 Claude Code、Codex 等成熟编程智能体的运行框架</strong>，仅通过 5 个基础接口向智能体暴露机器人的观察、状态与动作。团队表示希望向社区开源一套统一的机器人操作智能体运行框架。</p>
+      <ul>
+        <li>在 RoboDojo 与 RoboTwin 2.0 C2R 双臂桌面操作仿真基准中，平均任务成功率由 <strong>34.0% 升至 64.7%</strong></li>
+        <li>相较原版 Hy4，<strong>Token 消耗减少约 66%</strong>，单任务成本由 <strong>1.28 美元降至 0.52 美元（-59%）</strong></li>
+        <li>团队强调大规模、多样且结果可自动验证的合成仿真环境是物理智能体进步的关键驱动力</li>
+      </ul>
+      <blockquote>把「写代码改世界」的 harness 直接搬到「调动作改物理世界」，省掉重造一套机器人智能体栈的力气，是今天最值得关注的技术收敛信号。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-embodied">具身智能</span>摩尔线程推出具身智能全栈平台 MT LambdaX，发起 LambdaX 伙伴联盟</h3>
+      <p>12 月 29 日 MDC 2026 上，摩尔线程发布面向物理 AI 的具身智能全栈平台 <strong>MT LambdaX</strong>，打通仿真、训练与部署全流程，主打「一个平台、一站开发、一键部署」，并同步发起 <strong>LambdaX 伙伴联盟</strong>共建国产物理 AI 生态。</p>
+      <ul>
+        <li>现场人形机器人依托<strong>「云端 S5000 训练 + 端侧 E300 部署」</strong>，展示源策未来全身运动控制模型 <strong>Anchor 1</strong> 的端侧落地能力</li>
+        <li>MTT E300 基于摩尔线程长江 SoC，集成 <strong>8 核 ARM CPU、MT 高性能 GPU、双核 NPU</strong> 及 VPU/DPU/ISP/Audio DSP 等加速器</li>
+        <li>同日 A 股人形机器人概念震荡回升，赛迪披露 2026 上半年国产整机超 400 款、产量超 4 万台，全年预计破 10 万台</li>
+      </ul>
+      <blockquote>国产算力正从「能训」走向「仿真—训练—端侧部署」闭环，具身智能的竞争维度也从单一算法扩展到芯片与工具链配套。</blockquote>
+    </div>
+
+  </div>
+</section>
+
 <!-- ===== 2026-12-28 ===== -->
 <section class="day-section" id="day-1228">
   <div class="day-header" onclick="toggleDay(this)">
