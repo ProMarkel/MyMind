@@ -219,6 +219,72 @@
 
 <main>
 
+<!-- ===== 2026-12-31 ===== -->
+<section class="day-section" id="day-1231">
+  <div class="day-header" onclick="toggleDay(this)">
+    <h2>📰 每日 AI 动态精选 · 2026年12月31日（周四）</h2>
+    <span class="badge">AI Coding + 具身智能<span class="arrow">▼</span></span>
+  </div>
+  <div class="day-content">
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>SMAT：「没有领导」的自组织智能体编程团队通过率 73.05%，成本低 43.2%</h3>
+      <p>微软亚洲研究院联合华中科技大学、复旦大学的 <strong>SMAT</strong> 论文（arXiv:2612.34628，12 月 21 日提交，12 月 31 日引发集中讨论）让所有编程智能体权限完全平等，可自行创建、暂停、恢复与退役同伴，<strong>不设中央指挥者与固定层级</strong>。在 ProgramBench 五个最难任务上基于 GPT-6.2 Sol 的 3 小时测试中，自组织团队反超固定 32 智能体团队。</p>
+      <ul>
+        <li>隐藏测试平均通过率 <strong>73.05%</strong>，对比固定 32 智能体团队的 <strong>64.14%</strong></li>
+        <li>成本降低 <strong>43.2%</strong>；另一实验中最多 <strong>147 个活跃智能体</strong> 3 小时从零构建求解器</li>
+        <li>作者本地复测称该求解器超过 SMT-COMP 2026 五个赛道冠军，但属预印本、未经同行评审与独立复现</li>
+      </ul>
+      <blockquote>多智能体提效未必靠更强的调度器，让权限对等、自行增减人手反而更省；不过「本地复测胜冠军」要等第三方复现再下结论。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>年末编程模型榜单刷新：Claude Opus 5.6 领跑编程工程，Kimi K3.1 Pro 登顶 Terminal-Bench 实测</h3>
+      <p>12 月 31 日多家榜单同步更新：ModelSage 基于 Artificial Analysis 实测的 <strong>Terminal-Bench v4.0 与 SciCode</strong> 换算分，Kimi K3.1 Pro 位列第一；AOB 全球模型速报按编程工程（权重 38%）口径，<strong>Claude Opus 5.6 居首</strong>。两家榜单分项与加权方式不同，排名差异主要来自口径而非模型能力反转。</p>
+      <ul>
+        <li>ModelSage（12-31）：Kimi K3.1 Pro <strong>100.0</strong>、Claude Fable 5.2 <strong>99.5</strong>、Claude Opus 5.5 <strong>98.9</strong></li>
+        <li>AOB 编程工程：Claude Opus 5.6 <strong>74.2</strong>、Claude Fable 5.2 <strong>72.0</strong>、GPT-6.3 Astra <strong>71.9</strong></li>
+        <li>API 性价比前沿：DeepSeek V4.1 Flash 1214 约 <strong>$0.80/1M token</strong>，Muse Ember 1.1 约 <strong>$0.40/1M token</strong></li>
+      </ul>
+      <blockquote>榜首换人常常只是换尺子；给编码 Agent 选型，还是得拿自己的仓库与任务分布跑一轮再定价。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-embodied">具身智能</span>365 字节代码复现宇树 Dex5-S 转笔，无需神经网络与人类示范</h3>
+      <p>12 月 31 日，翁家翌公开用 <strong>GPT-6.3 Astra</strong> 生成的极简 Python 控制程序复现了宇树五指灵巧手 Dex5-S 的转笔技能：连权重在内整个程序仅 <strong>365 字节</strong>，不使用神经网络、人类动作示范或现成奖励函数，笔从空中落下后由手指接住并连续转动一分钟。此前宇树刚全开源转笔的训练方案、仿真环境、模型权重与真机部署流程，该方案依赖人类示范与世界模型。</p>
+      <ul>
+        <li>控制程序总大小 <strong>365B</strong>（不足 1KB），连续转笔 <strong>1 分钟</strong></li>
+        <li>提示词明确禁止神经网络、梯度下降、人类示范、联网与参考已有解法，仅靠与物理仿真环境交互</li>
+        <li>目前<strong>仅在仿真中跑通</strong>，尚未做真机验证；作者同步抛出「训具身 NN 模型的公司都是骗钱」的争议观点</li>
+      </ul>
+      <blockquote>Code-as-Policy 的极简控制是对「一切都要训大模型」的有力反例，但仿真转笔和真机转笔之间还隔着一个物理世界，先等复现再吵。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-embodied">具身智能</span>6 台轮式机器人 7×24 包下精密装配线，考核标尺转向节拍与连续可靠性</h3>
+      <p>据证券时报 12 月 31 日报道，宁波均普智能新能源汽车 <strong>BMS 控制器精密装配中试产线</strong>上，6 台 G2 轮式具身机器人已连续 7 天 24 小时运转，覆盖上料扫码、加热铆接、视觉检测、后盖压装、高压测试等 9 道工序。与此同时，上海发布方案明确到 <strong>2028 年推动 2 万台具身智能机器人实景应用</strong>，1X 家用机器人 NEO 也已启动首批亲友交付并移除远程「专家模式」。</p>
+      <ul>
+        <li>6 台 G2 连续 <strong>7×24 小时</strong>覆盖 9 道工序，对位精度 <strong>1 毫米以内</strong>、并线稳定率 <strong>99.9%</strong>、单工序节拍 <strong>&lt;70 秒</strong></li>
+        <li>研报口径：智元 G2 在龙旗南昌工厂 6 天完成 <strong>17,500 余件</strong>、成功率 <strong>99.99%</strong>；工信部预计 2026 年国内人形机器人产量突破 <strong>10 万台</strong></li>
+        <li>1X NEO 可选 <strong>2 万美元</strong>买断或 <strong>499 美元/月</strong>订阅，开放预订前 5 天预订超 1 万人</li>
+      </ul>
+      <blockquote>岁末的具身智能不再比谁翻跟头漂亮，而是比几千小时运转下的节拍、成功率与部件一致性——真实产线不给演示留情面。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-other">行业动态</span>谷歌两款 Gemini 模型代码圣诞假期被复制，FBI 介入调查</h3>
+      <p>谷歌 12 月 29 日在安全博客披露，12 月 24 日至 25 日攻击者利用涉及一名员工凭证的漏洞，进入托管 Gemini 模型的独立云端测试环境，复制了已广泛提供的 <strong>Gemini 4 Hydrogen 与 Gemini 4 Carbon</strong> 部分版本代码副本；12 月 30 日 The Verge 报道 <strong>FBI 已介入调查</strong>，路透社另称 Anthropic 在同期挫败了类似入侵尝试。谷歌已向 SEC 提交重大网络安全事件披露。</p>
+      <ul>
+        <li>入侵窗口 <strong>12 月 24—25 日</strong>，入口为<strong>员工凭证漏洞</strong>，目标为独立云端测试环境</li>
+        <li>官方称已阻断访问，未发现模型篡改、内部人员参与或客户/用户/训练数据被未授权访问，<strong>未说明是否涉及模型权重</strong></li>
+        <li>甲骨文同期披露最高 <strong>157 亿美元</strong>以设备作担保的延迟提款贷款，AI 算力融资转向债务化</li>
+      </ul>
+      <blockquote>模型代码本身已成高价值资产，年末这起凭证失守事故会把 AI 实验室的身份治理与供应链安全推上 2027 年的监管议程。</blockquote>
+    </div>
+
+  </div>
+</section>
+
 <!-- ===== 2026-12-30 ===== -->
 <section class="day-section" id="day-1230">
   <div class="day-header" onclick="toggleDay(this)">
