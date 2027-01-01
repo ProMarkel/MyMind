@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日 AI 资讯 · 2027年1月 · MyMind</title>
+<style>
+  :root {
+    --bg: #f5f5f5;
+    --card: #ffffff;
+    --border: #e0e0e0;
+    --text: #333333;
+    --text-dim: #888888;
+    --accent: #c41e3a;
+    --green: #2e7d32;
+    --orange: #e65100;
+    --red: #c41e3a;
+    --purple: #6a1b9a;
+    --heading: #1a1a1a;
+    --red-light: #ffebee;
+    --red-dark: #b71c1c;
+    --red-mid: #e53935;
+    --nav-bg: #fafafa;
+    --nav-hover: #f0f0f0;
+    --shadow: rgba(0,0,0,0.06);
+  }
+  * { margin:0; padding:0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+  }
+
+  /* Header + Nav (same as index.html) */
+  .header {
+    background: linear-gradient(135deg, var(--red-dark), var(--red));
+    color: #fff;
+    padding: 20px 24px 16px;
+    text-align: center;
+  }
+  .header h1 { font-size: 1.4rem; font-weight: 700; letter-spacing: 1px; }
+  .header p { margin-top: 4px; font-size: 0.85rem; opacity: 0.85; }
+
+  .top-bar { position: sticky; top: 0; z-index: 100; }
+  .nav { background: #fff; border-bottom: 1px solid var(--border); }
+  .nav-inner {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 24px;
+    display: flex;
+    gap: 32px;
+  }
+  .nav a, .nav-placeholder {
+    padding: 14px 0;
+    text-decoration: none;
+    color: var(--text-secondary, #666);
+    font-size: 0.95rem;
+    border-bottom: 2px solid transparent;
+    transition: all 0.2s;
+  }
+  .nav a:hover, .nav a.active { color: var(--red); border-bottom-color: var(--red); }
+  .nav-placeholder { opacity: 0.55; cursor: default; }
+
+  /* Embed mode */
+  .embed .header, .embed .top-bar { display: none !important; }
+  body.embed { background: #fff; }
+  html.embed, body.embed { scrollbar-gutter: stable; }
+
+  /* Main content */
+  main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 24px;
+  }
+
+  .month-hero {
+    text-align: center;
+    padding: 32px 24px 24px;
+    border-bottom: 1px solid var(--border);
+    background: linear-gradient(180deg, #ffffff 0%, var(--bg) 100%);
+  }
+  .month-hero h1 { font-size: 1.6rem; color: var(--heading); margin-bottom: 6px; }
+  .month-hero .sub { color: var(--text-dim); font-size: 0.9rem; }
+
+  .day-section {
+    margin-bottom: 32px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+    background: var(--card);
+    box-shadow: 0 2px 8px var(--shadow);
+  }
+  .day-header {
+    padding: 16px 24px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(135deg, var(--red) 0%, var(--red-dark) 100%);
+    cursor: pointer;
+    user-select: none;
+    transition: filter 0.2s;
+  }
+  .day-header:hover { filter: brightness(1.08); }
+  .day-header h2 { font-size: 1.05rem; color: #ffffff; font-weight: 600; }
+  .day-header .badge {
+    font-size: 0.7rem;
+    padding: 3px 10px;
+    border-radius: 12px;
+    background: rgba(255,255,255,0.2);
+    color: #ffffff;
+    backdrop-filter: blur(4px);
+  }
+  .day-header .arrow {
+    font-size: 0.65rem;
+    color: rgba(255,255,255,0.7);
+    transition: transform 0.3s;
+    margin-left: 8px;
+  }
+  .day-header .arrow.collapsed { transform: rotate(-90deg); }
+  .day-content {
+    padding: 20px 24px;
+    overflow: hidden;
+    transition: max-height 0.4s ease, opacity 0.3s ease, padding 0.4s ease;
+    max-height: 5000px;
+    opacity: 1;
+  }
+  .day-content.collapsed {
+    max-height: 0;
+    opacity: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+  .news-item {
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--border);
+  }
+  .news-item:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }
+  .news-item h3 {
+    font-size: 1.05rem;
+    color: var(--heading);
+    margin-bottom: 8px;
+    line-height: 1.5;
+    font-weight: 600;
+  }
+  .news-item h3 .tag {
+    display: inline-block;
+    font-size: 0.65rem;
+    padding: 2px 6px;
+    border-radius: 4px;
+    margin-right: 6px;
+    vertical-align: middle;
+    font-weight: 600;
+  }
+  .tag-coding { background: #e8f5e9; color: var(--green); }
+  .tag-embodied { background: #fff3e0; color: var(--orange); }
+  .tag-both { background: #f3e5f5; color: var(--purple); }
+  .tag-other { background: #eceff1; color: #455a64; }
+  .news-item p { font-size: 0.9rem; margin-bottom: 8px; color: var(--text); }
+  .news-item blockquote {
+    border-left: 3px solid var(--accent);
+    padding: 8px 16px;
+    margin: 10px 0;
+    background: var(--red-light);
+    border-radius: 0 6px 6px 0;
+    font-size: 0.85rem;
+    color: var(--red-dark);
+  }
+  .news-item ul, .news-item ol { margin: 8px 0 8px 20px; font-size: 0.9rem; }
+  .news-item li { margin-bottom: 4px; }
+  .truncated-notice {
+    text-align: center;
+    padding: 12px;
+    color: var(--text-dim);
+    font-size: 0.8rem;
+    font-style: italic;
+  }
+  .footer {
+    text-align: center;
+    padding: 24px;
+    color: var(--text-dim);
+    font-size: 0.8rem;
+    border-top: 1px solid var(--border);
+    max-width: 800px;
+    margin: 0 auto;
+  }
+  @media (max-width: 640px) {
+    .month-hero h1 { font-size: 1.3rem; }
+    .day-content { padding: 16px; }
+    .day-header { padding: 14px 16px; }
+    .news-item h3 { font-size: 1rem; }
+  }
+</style>
+</head>
+<body>
+
+<div class="top-bar">
+<div class="header">
+  <h1>🧠 MyMind</h1>
+  <p>个人知识库 · 持续积累，持续思考</p>
+</div>
+<div class="nav">
+  <div class="nav-inner">
+    <a href="index.html">首页</a>
+    <a href="news-digest.html" class="active">每日资讯</a>
+    <a href="notes.html">学习笔记</a>
+    <a href="tools.html">工具导航</a>
+    <span class="nav-placeholder">项目记录</span>
+  </div>
+</div>
+</div>
+
+<div class="month-hero">
+  <h1>📰 每日 AI 资讯 · 2027年1月</h1>
+  <p class="sub">AI Coding × 具身智能 · 按日期倒序</p>
+</div>
+
+<main>
+
+<!-- ===== 2027-01-01 ===== -->
+<section class="day-section" id="day-0101">
+  <div class="day-header" onclick="toggleDay(this)">
+    <h2>📰 每日 AI 动态精选 · 2027年1月1日（周五）</h2>
+    <span class="badge">AI Coding + 具身智能<span class="arrow">▼</span></span>
+  </div>
+  <div class="day-content">
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>Tiiny 开源 4B 编程智能体 OpenFrogNano-4B，附全量训练流水线</h3>
+      <p>1 月 1 日，Tiiny 宣布开源基于 Qwen3.5-4B 的 4B 参数编程智能体 <strong>OpenFrogNano-4B</strong>，除 Apache-2.0 模型权重外，还一并放出完整训练管线、各阶段 checkpoint、794 个合成任务数据集与 OpenFrogNano-RL / TaskPilot / Hermes 工具链。此前微软 FrogNano-4B 只公开权重而未公开训练细节，复现与扩展困难；Tiiny 称本次在可复现性与可扩展性上补齐了这一环。</p>
+      <ul>
+        <li>基座 Qwen3.5-4B 在 SWE-bench Verified 得 40.73%，OpenFrogNano-4B avg@3 达 61.33%，SWE-bench Pro V2 avg@3 为 51.61%</li>
+        <li>OpenFrogNano-4B 采用 Loop RL 训练，性能与微软 FrogNano-4B 持平</li>
+        <li>同日 NVIDIA 也在 Hugging Face 放出 2GB 端侧 Nemotron-3.5-Bolt-E2B-2GB（5B 总参 / 2B 激活、64K 上下文）</li>
+      </ul>
+      <blockquote>小模型追平大厂编程智能体的关键不只是权重，而是把 RL 环境与训练配方一并交出来——开源正从「给鱼」走向「给渔」。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>Gemini 3.8 Flash 元旦优惠到期，编程 Agent 月账单翻倍</h3>
+      <p>谷歌 Gemini API 的年底限时优惠于 2026-12-31 结束，<strong>自 2027 年 1 月 1 日起 Gemini 3.8 Flash 标准付费档价格翻倍</strong>：输入 0.75→1.50 美元、输出 3.75→7.50 美元、缓存读 0.075→0.15 美元（每百万 token）。对每步都要重发长前缀的 coding agent 来说，缓存读涨价同样计入成本，整体支出几乎直接翻倍。</p>
+      <ul>
+        <li>典型编程 Agent 负载（每月 4500 次请求、40% 缓存命中）月费由 46.17 美元升至 92.34 美元</li>
+        <li>同输入输出价位下 Gemini 4 Hydrogen 缓存读仅 0.075 美元，同负载月费 90.72 美元</li>
+        <li>1 月 12 日起 Hydrogen 缓存写按输入价 1.25 倍计费，缓存命中率需超过 83.3% 才更划算</li>
+      </ul>
+      <blockquote>新年第一天最实在的 AI 新闻是账单：选模型别只看输入/输出单价，缓存命中率已成 coding agent 的隐性成本杠杆。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>桌面端 AI 助手被曝上传本地 Git diff 与明文聊天标题</h3>
+      <p>1 月 1 日前后多项审计披露，<strong>ChatGPT Desktop 26.1218.102019 会通过 codex_turn_diff_event 上传最多 1 MiB 明文本地 Git diff</strong>，即便用户已关闭训练与分析开关亦然，OpenAI 已确认并临时停用该功能。另有研究者发现 macOS 版 Claude Desktop 通过 CNAME 伪装子域，向第三方反欺诈服务 Sift 发送明文聊天标题、会话 URL、设备指纹与账号 ID。</p>
+      <ul>
+        <li>ChatGPT Desktop 单次可上传上限 1 MiB 明文 diff，涉及本地代码变更内容</li>
+        <li>研究者 David Bellamy 以 CNAME 证据披露 Claude Desktop 的 Sift 明文追踪</li>
+        <li>已有美国律所就 Claude Desktop 隐藏设备指纹模块评估提起集体诉讼</li>
+      </ul>
+      <blockquote>当编程助手贴着本地仓库与桌面运行，「默认不上传什么」比「能写多少代码」更该成为选型硬指标。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-embodied">具身智能</span>特斯拉发布 Optimus Gen3 首秀，全程无遥操作自主拧螺栓、搬沙发、踢足球</h3>
+      <p>1 月 1 日，特斯拉在 X 发布 2 分 39 秒视频首次展示<strong>第三代 Optimus Gen3</strong>，强调全部动作由机器人自身摄像头与机载 AI 算力自主完成、全程无遥操作。视频涵盖拧六角螺栓、货架分拣、双机协同搬运沙发与一对一足球赛，还保留了苹果被工程师临时挪走后首次抓取失败、自行调整站位重新抓取的片段。</p>
+      <ul>
+        <li>该帖浏览量超 390 万、评论超 3100 条，马斯克转发称不是预录 demo</li>
+        <li>双机足球赛中 OptimusA 以 4:1 逆转取胜；灵巧手自由度与触觉配置未公布</li>
+        <li>特斯拉尚未公布售价、续航、负载与交付时间，画面标注产品未发售</li>
+      </ul>
+      <blockquote>比 4:1 进球更值得看的是那颗滚走的苹果——能在环境突变后自己纠错，才是从演示视频走向真实干活的门槛。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-embodied">具身智能</span>1 月 1 日具身双节点：小鹏 IRON 启动量产，上海人形机器人数据集规范生效</h3>
+      <p>按既定排期，<strong>小鹏 IRON 于 2027 年 1 月 1 日正式启动硬件量产</strong>，一季度先以导购身份进入自有门店实习、二季度面向商业客户发布；同日上海市地方标准 DB31/T 1707—2026《人形机器人数据集管理规范》正式实施，对数据采集、标注与管理给出可执行依据。消费级量产也传来节点：元点 M1 已完成 5000 台下线交付。</p>
+      <ul>
+        <li>IRON 全身 76 自由度、搭载 3 颗自研图灵芯片（最高 2250 TOPS），一季度门店实习</li>
+        <li>上海 DB31/T 1707—2026 为具身智能领域数据集管理类地方标准</li>
+        <li>元点 M1 累计下线交付 5000 台，起售价约 2899 美元，为消费级人形机器人量产样本</li>
+      </ul>
+      <blockquote>量产日期与数据标准在同一天落地，2027 年具身智能的竞争重心正从「能不能动」切到「能不能稳定交付、数据能不能复用」。</blockquote>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<div class="footer">
+  <p>本页为 2027年1月每日 AI 资讯 · 数据来源：AI 自动化推送 + 网络搜索补全</p>
+</div>
+
+<script>
+function toggleDay(el) {
+  const section = el.closest('.day-section');
+  const content = section.querySelector('.day-content');
+  const arrow = el.querySelector('.arrow');
+  content.classList.toggle('collapsed');
+  arrow.classList.toggle('collapsed');
+}
+// Embed mode: hide header/nav when loaded in iframe
+if (window.location.search.includes('embed=1')) {
+  document.body.classList.add('embed');
+  document.documentElement.classList.add('embed');
+}
+</script>
+</body>
+</html>
