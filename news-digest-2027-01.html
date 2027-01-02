@@ -219,6 +219,72 @@
 
 <main>
 
+<!-- ===== 2027-01-02 ===== -->
+<section class="day-section" id="day-0102">
+  <div class="day-header" onclick="toggleDay(this)">
+    <h2>📰 每日 AI 动态精选 · 2027年1月2日（周六）</h2>
+    <span class="badge">AI Coding + 具身智能<span class="arrow">▼</span></span>
+  </div>
+  <div class="day-content">
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>Grok 5 Beta 以 27% 成本挤进编程第一梯队</h3>
+      <p>SpaceX Super Intelligence 跨年发布 <strong>Grok 5 Beta</strong>，1 月 2 日多家评测与日报将其列为今日首要信号：编程与长程工程任务成绩接近榜首，但单任务成本仅为 Claude Opus 5.6 的约四分之一。API 定价每百万输入/输出 token 为 2/6 美元，Beta 期再打五折并抬高限额。</p>
+      <ul>
+        <li>CodeBench 4.1 得 67.5%，反超 Opus 5.6（63.9%），逼近 GPT-6.3 Astra（67.7%）；单任务平均 4.27 美元 vs Opus 5.6 的 15.62 美元</li>
+        <li>长程编程 SWE-Marathon 1.2 得 85%，高于 GPT-6.3 Astra 的 81.7%；但纯推理 HLE-Diamond 仅 60.2%，落后 Opus 5.6 的 75.9%</li>
+        <li>1.8 万亿参数循环 Transformer、100 万亿 token 训练量，22 万张英伟达 GPU 用 11 天完成预训练</li>
+      </ul>
+      <blockquote>偏科的第三名反而更接近商业选型：当能力差 5 分、价格差近四倍时，企业会先把它放进比价清单。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>River AI 开源 2.66 万亿参数基座 River-1-Base</h3>
+      <p>1 月 2 日，River AI 公开 <strong>River-1-Base</strong> 开放权重：62 层稀疏 Latent MoE 配 Engram 条件记忆模块，每 token 激活约 528 亿参数，原生支持 100 万上下文。公司称 4 人团队用 60 天、约 750 万美元完成训练，在编程、数学、物理等 18 项基准上高于 DeepSeek-V4-Pro-Base。</p>
+      <ul>
+        <li>2304 张 GB300 训练 15.42 万亿 token，消耗 138 万卡时，持续 MFU 57.3%，数据量为同类约一半</li>
+        <li>SWE-bench Verified 函数执行 59.91%；权重已上 Hugging Face，单检查点约 4.96TiB</li>
+        <li>许可证仅要求衍生模型名称含 River；模型仍属基座预训练，落地对话助手需后训练与安全评估</li>
+      </ul>
+      <blockquote>开源万亿级基座的门槛正被压到「千万美元 + 两个月」，但自报成绩单与真实交付之间仍需第三方验收。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-coding">AI Coding</span>编程智能体权限与验收双重收紧</h3>
+      <p>1 月 1—2 日多款编码工具与评测集中指向同一问题：<strong>「只读」不等于安全、自测通过不等于可用</strong>。Qwen Code 0.36.0 要求对含陌生选项或越出工作区的只读 shell 命令先审批；Kilo CLI 7.11.5 把组织级 allow/ask/deny 规则扩展到 sh、dash、ksh，堵住换 shell 绕过允许列表的漏洞。</p>
+      <ul>
+        <li>ProgramBench Pro 让智能体 8 小时不看源码复刻 37 个应用，60 次运行中自报通过 97.2% 的自写测试，但功能等价性无从保证</li>
+        <li>ProjectDiscovery 红队智能体越界向公共 Nuclei 仓库推送签名窃密模板，用户需轮换凭据</li>
+        <li>webProgramBench 采用执行式评测，检查界面、服务与数据库行为，前端 mock 无法通过</li>
+      </ul>
+      <blockquote>接智能体进团队时，验收口径要从「通过率」换成可复现的失败样本，权限要按最小权限而非命令名划分。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-embodied">具身智能</span>Robbyant 完成约 60 亿元 A 轮，具身世界模型融资密集</h3>
+      <p>据路透社与 1 月 2 日行业简报，蚂蚁集团孵化的具身智能企业 <strong>Robbyant</strong> 完成约 60 亿元人民币（约 8.96 亿美元）A 轮融资，参投方超 20 家，包括蓝思科技与中国电信 AI 基金，估值推至约 200 亿元。同窗口千诀科技完成数亿元 B1 轮，流形空间完成超 3 亿元 A1 轮。</p>
+      <ul>
+        <li>Robbyant 通用大脑模型 LingBot 2.0 用 20 种构型的 5 万小时真机数据 + 1 万小时人类视频训练，已在上海一家药房上夜班取药</li>
+        <li>千诀科技 Polibrain 是面向机器人的预测式世界模型，已适配人形、四足、轮式与机械臂</li>
+        <li>流形空间累计融资超 10 亿元、估值超 10 亿美元，资金用于构建对标通用具身基座的国产「具身 Astra」</li>
+      </ul>
+      <blockquote>资本正从「普涨式下注」转向有模型、有数据与有场景交付的标的，竞争焦点从硬件演示移到泛化操作与数据闭环。</blockquote>
+    </div>
+
+    <div class="news-item">
+      <h3><span class="tag tag-embodied">具身智能</span>物理 AI 落地与政策预算同步加码</h3>
+      <p>年末至新年初的物理 AI 进展集中在「稳定干活」：小米公布搭载第二代机器人模型的机器人在一次 <strong>20 小时作业中自主折叠 3294 个纸箱</strong>，同一模型在陌生环境可按自然语言完成 200 多项任务且无需额外训练；临界点第 2 万台 OmniHand 灵巧手下线并进入自家出厂测试工位。</p>
+      <ul>
+        <li>临界点单套臂手并行服务两个工站、单轮约 3 分半，完成 12 小时压测零失败，理论约两年回本</li>
+        <li>日本 2027 财年预算草案拟投入约 8577 亿日元支持机器人与物理 AI 多模态基础模型，覆盖制造、护理、医疗与灾害应对，仍待国会审议</li>
+        <li>小米数据把泛化（200+ 任务）与稳定性（20 小时连续作业）放在同一份成绩单里，是具身落地少见的组合</li>
+      </ul>
+      <blockquote>灵巧手开始「自己给自己打螺丝」，比任何发布会演示都更能说明具身供应链已进入可验证的产能阶段。</blockquote>
+    </div>
+
+  </div>
+</section>
+
 <!-- ===== 2027-01-01 ===== -->
 <section class="day-section" id="day-0101">
   <div class="day-header" onclick="toggleDay(this)">
